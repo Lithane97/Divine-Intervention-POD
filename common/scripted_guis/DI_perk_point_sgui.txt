@@ -13,8 +13,9 @@
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_animal_lifestyle_perk_points = 1
@@ -44,8 +45,9 @@ DI_remove_animal_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_animal_lifestyle_perk_points = -1
@@ -75,8 +77,9 @@ DI_add_arcana_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_arcana_lifestyle_perk_points = 1
@@ -106,8 +109,9 @@ DI_remove_arcana_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_arcana_lifestyle_perk_points = -1
@@ -137,8 +141,9 @@ DI_add_arcanoi_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_arcanoi_lifestyle_perk_points = 1
@@ -168,8 +173,9 @@ DI_remove_arcanoi_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_arcanoi_lifestyle_perk_points = -1
@@ -199,8 +205,9 @@ DI_add_blood_magic_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_blood_magic_lifestyle_perk_points = 1
@@ -230,8 +237,9 @@ DI_remove_blood_magic_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_blood_magic_lifestyle_perk_points = -1
@@ -261,8 +269,9 @@ DI_add_breedgifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_breedgifts_lifestyle_perk_points = 1
@@ -292,8 +301,9 @@ DI_remove_breedgifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_breedgifts_lifestyle_perk_points = -1
@@ -323,8 +333,9 @@ DI_add_chi_arts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_chi_arts_lifestyle_perk_points = 1
@@ -354,8 +365,9 @@ DI_remove_chi_arts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_chi_arts_lifestyle_perk_points = -1
@@ -385,8 +397,9 @@ DI_add_choleric_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_choleric_lifestyle_perk_points = 1
@@ -416,8 +429,9 @@ DI_remove_choleric_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_choleric_lifestyle_perk_points = -1
@@ -447,8 +461,9 @@ DI_add_common_arts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_common_arts_lifestyle_perk_points = 1
@@ -478,8 +493,9 @@ DI_remove_common_arts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_common_arts_lifestyle_perk_points = -1
@@ -509,8 +525,9 @@ DI_add_commongifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_commongifts_lifestyle_perk_points = 1
@@ -540,8 +557,9 @@ DI_remove_commongifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_commongifts_lifestyle_perk_points = -1
@@ -571,8 +589,9 @@ DI_add_dark_arcanoi_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_dark_arcanoi_lifestyle_perk_points = 1
@@ -602,8 +621,9 @@ DI_remove_dark_arcanoi_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_dark_arcanoi_lifestyle_perk_points = -1
@@ -633,8 +653,9 @@ DI_add_demon_arts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_demon_arts_lifestyle_perk_points = 1
@@ -664,8 +685,9 @@ DI_remove_demon_arts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_demon_arts_lifestyle_perk_points = -1
@@ -695,8 +717,9 @@ DI_add_diplomacy_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_diplomacy_lifestyle_perk_points = 1
@@ -726,8 +749,9 @@ DI_remove_diplomacy_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_diplomacy_lifestyle_perk_points = -1
@@ -757,8 +781,9 @@ DI_add_endowments_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_endowments_lifestyle_perk_points = 1
@@ -788,8 +813,9 @@ DI_remove_endowments_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_endowments_lifestyle_perk_points = -1
@@ -819,8 +845,9 @@ DI_add_faith_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_faith_lifestyle_perk_points = 1
@@ -850,8 +877,9 @@ DI_remove_faith_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_faith_lifestyle_perk_points = -1
@@ -881,8 +909,9 @@ DI_add_fleshcrafting_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_fleshcrafting_lifestyle_perk_points = 1
@@ -912,8 +941,9 @@ DI_remove_fleshcrafting_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_fleshcrafting_lifestyle_perk_points = -1
@@ -943,8 +973,9 @@ DI_add_hekau_alchemy_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_hekau_alchemy_lifestyle_perk_points = 1
@@ -974,8 +1005,9 @@ DI_remove_hekau_alchemy_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_hekau_alchemy_lifestyle_perk_points = -1
@@ -1005,8 +1037,9 @@ DI_add_hekau_amulets_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_hekau_amulets_lifestyle_perk_points = 1
@@ -1036,8 +1069,9 @@ DI_remove_hekau_amulets_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_hekau_amulets_lifestyle_perk_points = -1
@@ -1067,8 +1101,9 @@ DI_add_hekau_celestial_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_hekau_celestial_lifestyle_perk_points = 1
@@ -1098,8 +1133,9 @@ DI_remove_hekau_celestial_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_hekau_celestial_lifestyle_perk_points = -1
@@ -1129,8 +1165,9 @@ DI_add_hekau_effigy_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_hekau_effigy_lifestyle_perk_points = 1
@@ -1160,8 +1197,9 @@ DI_remove_hekau_effigy_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_hekau_effigy_lifestyle_perk_points = -1
@@ -1191,8 +1229,9 @@ DI_add_hekau_necromancy_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_hekau_necromancy_lifestyle_perk_points = 1
@@ -1222,8 +1261,9 @@ DI_remove_hekau_necromancy_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_hekau_necromancy_lifestyle_perk_points = -1
@@ -1253,8 +1293,9 @@ DI_add_hekau_nomenclature_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_hekau_nomenclature_lifestyle_perk_points = 1
@@ -1284,8 +1325,9 @@ DI_remove_hekau_nomenclature_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_hekau_nomenclature_lifestyle_perk_points = -1
@@ -1315,8 +1357,9 @@ DI_add_hengeyokaigifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_hengeyokaigifts_lifestyle_perk_points = 1
@@ -1346,8 +1389,9 @@ DI_remove_hengeyokaigifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_hengeyokaigifts_lifestyle_perk_points = -1
@@ -1377,8 +1421,9 @@ DI_add_intrigue_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_intrigue_lifestyle_perk_points = 1
@@ -1408,8 +1453,9 @@ DI_remove_intrigue_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_intrigue_lifestyle_perk_points = -1
@@ -1439,8 +1485,9 @@ DI_add_investiture_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_investiture_lifestyle_perk_points = 1
@@ -1470,8 +1517,9 @@ DI_remove_investiture_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_investiture_lifestyle_perk_points = -1
@@ -1501,8 +1549,9 @@ DI_add_jade_arcanoi_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_jade_arcanoi_lifestyle_perk_points = 1
@@ -1532,8 +1581,9 @@ DI_remove_jade_arcanoi_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_jade_arcanoi_lifestyle_perk_points = -1
@@ -1563,8 +1613,9 @@ DI_add_learning_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_learning_lifestyle_perk_points = 1
@@ -1594,8 +1645,9 @@ DI_remove_learning_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_learning_lifestyle_perk_points = -1
@@ -1625,8 +1677,9 @@ DI_add_lore_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_lore_lifestyle_perk_points = 1
@@ -1656,8 +1709,9 @@ DI_remove_lore_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_lore_lifestyle_perk_points = -1
@@ -1687,8 +1741,9 @@ DI_add_lunar_auspicegifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_lunar_auspicegifts_lifestyle_perk_points = 1
@@ -1718,8 +1773,9 @@ DI_remove_lunar_auspicegifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_lunar_auspicegifts_lifestyle_perk_points = -1
@@ -1749,8 +1805,9 @@ DI_add_maeljingifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_maeljingifts_lifestyle_perk_points = 1
@@ -1780,8 +1837,9 @@ DI_remove_maeljingifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_maeljingifts_lifestyle_perk_points = -1
@@ -1811,8 +1869,9 @@ DI_add_martial_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_martial_lifestyle_perk_points = 1
@@ -1842,8 +1901,9 @@ DI_remove_martial_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_martial_lifestyle_perk_points = -1
@@ -1873,8 +1933,9 @@ DI_add_melancholy_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_melancholy_lifestyle_perk_points = 1
@@ -1904,8 +1965,9 @@ DI_remove_melancholy_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_melancholy_lifestyle_perk_points = -1
@@ -1935,8 +1997,9 @@ DI_add_misc_arcanoi_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_misc_arcanoi_lifestyle_perk_points = 1
@@ -1966,8 +2029,9 @@ DI_remove_misc_arcanoi_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_misc_arcanoi_lifestyle_perk_points = -1
@@ -1997,8 +2061,9 @@ DI_add_mnesis_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_mnesis_lifestyle_perk_points = 1
@@ -2028,8 +2093,9 @@ DI_remove_mnesis_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_mnesis_lifestyle_perk_points = -1
@@ -2059,8 +2125,9 @@ DI_add_necro_magic_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_necro_magic_lifestyle_perk_points = 1
@@ -2090,8 +2157,9 @@ DI_remove_necro_magic_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_necro_magic_lifestyle_perk_points = -1
@@ -2121,8 +2189,9 @@ DI_add_noble_arts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_noble_arts_lifestyle_perk_points = 1
@@ -2152,8 +2221,9 @@ DI_remove_noble_arts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_noble_arts_lifestyle_perk_points = -1
@@ -2183,8 +2253,9 @@ DI_add_phlegmatic_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_phlegmatic_lifestyle_perk_points = 1
@@ -2214,8 +2285,9 @@ DI_remove_phlegmatic_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_phlegmatic_lifestyle_perk_points = -1
@@ -2245,8 +2317,9 @@ DI_add_planetarygifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_planetarygifts_lifestyle_perk_points = 1
@@ -2276,8 +2349,9 @@ DI_remove_planetarygifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_planetarygifts_lifestyle_perk_points = -1
@@ -2307,8 +2381,9 @@ DI_add_possessedpower_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_possessedpower_lifestyle_perk_points = 1
@@ -2338,8 +2413,9 @@ DI_remove_possessedpower_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_possessedpower_lifestyle_perk_points = -1
@@ -2369,8 +2445,9 @@ DI_add_psi_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_psi_lifestyle_perk_points = 1
@@ -2400,8 +2477,9 @@ DI_remove_psi_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_psi_lifestyle_perk_points = -1
@@ -2431,8 +2509,9 @@ DI_add_qiao_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_qiao_lifestyle_perk_points = 1
@@ -2462,8 +2541,9 @@ DI_remove_qiao_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_qiao_lifestyle_perk_points = -1
@@ -2493,8 +2573,9 @@ DI_add_realm_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_realm_lifestyle_perk_points = 1
@@ -2524,8 +2605,9 @@ DI_remove_realm_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_realm_lifestyle_perk_points = -1
@@ -2555,8 +2637,9 @@ DI_add_sanguine_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_sanguine_lifestyle_perk_points = 1
@@ -2586,8 +2669,9 @@ DI_remove_sanguine_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_sanguine_lifestyle_perk_points = -1
@@ -2617,8 +2701,9 @@ DI_add_shintai_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_shintai_lifestyle_perk_points = 1
@@ -2648,8 +2733,9 @@ DI_remove_shintai_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_shintai_lifestyle_perk_points = -1
@@ -2679,8 +2765,9 @@ DI_add_slivers_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_slivers_lifestyle_perk_points = 1
@@ -2710,8 +2797,9 @@ DI_remove_slivers_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_slivers_lifestyle_perk_points = -1
@@ -2741,8 +2829,9 @@ DI_add_solar_auspicegifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_solar_auspicegifts_lifestyle_perk_points = 1
@@ -2772,8 +2861,9 @@ DI_remove_solar_auspicegifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_solar_auspicegifts_lifestyle_perk_points = -1
@@ -2803,8 +2893,9 @@ DI_add_sorcery_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_sorcery_lifestyle_perk_points = 1
@@ -2834,8 +2925,9 @@ DI_remove_sorcery_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_sorcery_lifestyle_perk_points = -1
@@ -2865,8 +2957,9 @@ DI_add_soul_arts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_soul_arts_lifestyle_perk_points = 1
@@ -2896,8 +2989,9 @@ DI_remove_soul_arts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_soul_arts_lifestyle_perk_points = -1
@@ -2927,8 +3021,9 @@ DI_add_stewardship_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_stewardship_lifestyle_perk_points = 1
@@ -2958,8 +3053,9 @@ DI_remove_stewardship_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_stewardship_lifestyle_perk_points = -1
@@ -2989,8 +3085,9 @@ DI_add_streamgifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_streamgifts_lifestyle_perk_points = 1
@@ -3020,8 +3117,9 @@ DI_remove_streamgifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_streamgifts_lifestyle_perk_points = -1
@@ -3051,8 +3149,9 @@ DI_add_tan_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_tan_lifestyle_perk_points = 1
@@ -3082,8 +3181,9 @@ DI_remove_tan_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_tan_lifestyle_perk_points = -1
@@ -3113,8 +3213,9 @@ DI_add_theurgy_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_theurgy_lifestyle_perk_points = 1
@@ -3144,8 +3245,9 @@ DI_remove_theurgy_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_theurgy_lifestyle_perk_points = -1
@@ -3175,8 +3277,9 @@ DI_add_thorn_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_thorn_lifestyle_perk_points = 1
@@ -3206,8 +3309,9 @@ DI_remove_thorn_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_thorn_lifestyle_perk_points = -1
@@ -3237,8 +3341,9 @@ DI_add_tribalgifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_tribalgifts_lifestyle_perk_points = 1
@@ -3268,8 +3373,9 @@ DI_remove_tribalgifts_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_tribalgifts_lifestyle_perk_points = -1
@@ -3299,8 +3405,9 @@ DI_add_wanderer_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_wanderer_lifestyle_perk_points = 1
@@ -3330,8 +3437,9 @@ DI_remove_wanderer_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_wanderer_lifestyle_perk_points = -1
@@ -3361,8 +3469,9 @@ DI_add_wu_tan_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_wu_tan_lifestyle_perk_points = 1
@@ -3392,8 +3501,9 @@ DI_remove_wu_tan_pp = {
             limit = {
                 scope:DI_story = { has_variable = DI_pinned_char_var }
             }
-            every_living_character = {
-                limit = { has_character_flag = pinned_for_edit }
+            every_in_list = {
+                variable = pinned_characters
+                limit = { is_alive = yes }
 
                 hidden_effect = {
                     add_wu_tan_lifestyle_perk_points = -1

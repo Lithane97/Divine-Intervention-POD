@@ -3,7 +3,7 @@
   "status": "ready",
   "base_di": {
     "name": "Divine Intervention Cheat Menu",
-    "descriptor_hash": "77c03fb353ff62219265ad1eec8a88a85975630b0eb3b5ff2fdc1dafa07832d7"
+    "descriptor_hash": "bcec2e817da36f1d32a48fc4dfbb321f7eaf31768b10b517eb4d9f83bad3ba72"
   },
   "target_mod": {
     "name": "Princes of Darkness",
@@ -12,7 +12,7 @@
   "managed_files": {
     "events/DI_error_suppression.txt": {
       "kind": "generated",
-      "last_written_hash": "5aae97526f4cecaaa9d0a1a596ba130d1f257b9708c4e9e8f49ddb4cf7e206a1"
+      "last_written_hash": "c54259a48748a10bdbab32b6ce8f31ab580ef79eb10e460cdb0243da4f6e93be"
     },
     "common/modifiers/DI_lifestyle_present_modifiers.txt": {
       "kind": "generated",
@@ -40,11 +40,11 @@
     },
     "common/scripted_guis/DI_army_spawner_maa_sgui.txt": {
       "kind": "generated",
-      "last_written_hash": "f82b9cbff198373fff41c0d22026b92a10898cb685ace5b151a12ffe289e4a57"
+      "last_written_hash": "8a77cfc9995ce2ae904aa4fbe6f298d983580fa59c8973bbd8755b67d0d485b9"
     },
     "common/scripted_guis/DI_char_editor_lifestyle_present_sgui.txt": {
       "kind": "generated",
-      "last_written_hash": "20c970a16958fab2d35cc6ccd3a4a3b538fc32afb6aeb205a13209e9636bd352"
+      "last_written_hash": "a771fa195b532794be8ca3194bf6453d730e673739d49bc8ac23e54895bd573a"
     },
     "common/scripted_guis/DI_cultural_editor_pillars_sgui.txt": {
       "kind": "generated",
@@ -52,7 +52,7 @@
     },
     "common/scripted_guis/DI_dynamic_court_position_spawner_sgui.txt": {
       "kind": "generated",
-      "last_written_hash": "52c6f01d8c8f565f3b53d2045a56751fba9721c41fb2d74762499296397ae5c5"
+      "last_written_hash": "8c0f1b34b03c5673f3eaeac6b9f0b3602b2132fac8454080dd9e7e68fec3feaa"
     },
     "common/scripted_guis/DI_generated_court_position_availability_sgui.txt": {
       "kind": "generated",
@@ -68,7 +68,7 @@
     },
     "common/scripted_guis/DI_perk_point_sgui.txt": {
       "kind": "generated",
-      "last_written_hash": "d23bb394f2688e89ab57912ca51756aeaf65294ebf65336bc24d677659b43ef5"
+      "last_written_hash": "2013192dc150762049e17ec6062419dfd72d184757e993ee824b0257ab7b5712"
     },
     "common/scripted_guis/DI_title_manager_buildings_sgui.txt": {
       "kind": "generated",
@@ -342,6 +342,114 @@
     "common/scripted_guis/DI_innovation_bulk_sgui.txt": {
       "kind": "generated",
       "last_written_hash": "b85982b71569ca60dc2647f37ebc71a580d3c32a90c85d9215f44e3b8c4a8213"
+    },
+    "common/scripted_effects/DI_ce_generated_authority_effects.txt": {
+      "kind": "generated",
+      "last_written_hash": "514cc2c0156efe9d2281da78a1207f0255b26f826bb45c50f6705625aca08521"
+    },
+    "common/scripted_triggers/DI_ce_generated_authority_triggers.txt": {
+      "kind": "generated",
+      "last_written_hash": "0408ded7841476a41e7ea9e86ffe96d2fa9d22e2e6cf0eb7f78885e24b748021"
+    },
+    "gui/DI_character_editor_templates/DI_ce_presents_templates.gui": {
+      "kind": "generated",
+      "last_written_hash": "20490d3ca71e337d1e7f0b91de6fbd1f5e2a1edc1c9f57bd6fdb81491b844110"
+    },
+    "common/scripted_guis/DI_ce_generated_authority_sgui.txt": {
+      "kind": "generated",
+      "last_written_hash": "16f2ed99fdb1572d252b095fbcc45330607e1873530e7188ee0e5c41366ec753"
+    },
+    "localization/english/gui/DI_ce_generated_authority_l_english.yml": {
+      "kind": "generated",
+      "last_written_hash": "da70400a54d09285b8062d1e2aa07fdd1bd987eba319df39a454759e9c52fb44"
+    },
+    "localization/french/gui/DI_ce_generated_authority_l_french.yml": {
+      "kind": "generated",
+      "last_written_hash": "cd6656dcea67704cbbb6f9b1248cc271b3e2f9ee48d7487399384f805988b57b"
+    },
+    "localization/german/gui/DI_ce_generated_authority_l_german.yml": {
+      "kind": "generated",
+      "last_written_hash": "be02890ccc9b42f24608a0bafb49a37634aead24062ec3a0c91a7d4c1247e3a2"
+    },
+    "localization/spanish/gui/DI_ce_generated_authority_l_spanish.yml": {
+      "kind": "generated",
+      "last_written_hash": "c9dd833f9a29753a60f393ace0ff2210d16f9d3c924fb309e4486d8ba715b725"
+    },
+    "localization/russian/gui/DI_ce_generated_authority_l_russian.yml": {
+      "kind": "generated",
+      "last_written_hash": "6e38788dcf4645dc888f5714dc1038c5b7069d2b2227a69731c80a4a71eb0d95"
+    },
+    "localization/simp_chinese/gui/DI_ce_generated_authority_l_simp_chinese.yml": {
+      "kind": "generated",
+      "last_written_hash": "ec9128308afb44855500b93fd583f5cce097099abb96ff57123ec5c13de575e4"
+    },
+    "localization/korean/gui/DI_ce_generated_authority_l_korean.yml": {
+      "kind": "generated",
+      "last_written_hash": "85c75e091041c3989980580e76e7375c0d26462eb7c9deab202576b7de928b31"
+    },
+    "localization/japanese/gui/DI_ce_generated_authority_l_japanese.yml": {
+      "kind": "generated",
+      "last_written_hash": "03db1a47213c03a7887cd3fb08f4a0249fa06af67e07a024da46731d2c2258ac"
+    },
+    "localization/polish/gui/DI_ce_generated_authority_l_polish.yml": {
+      "kind": "generated",
+      "last_written_hash": "8cb9925a113a2d619a22b297becd9844a19090b0673814f98e6119b6d568ac54"
+    },
+    "common/scripted_guis/DI_char_editor_present_sgui.txt": {
+      "kind": "generated",
+      "last_written_hash": "7fcba6ba7db34ecf7153c1641df6cd6d537be20481a5a2e8120aa103084f43aa"
+    },
+    "gui/DI_title_manager_templates/DI_title_manager_domiciles.gui": {
+      "kind": "generated",
+      "last_written_hash": "99d44d6fe55dbf435a6352a6653ddd7510684fdd94762f5edf515cc70b87cf55"
+    },
+    "common/scripted_effects/DI_title_manager_domiciles_effects.txt": {
+      "kind": "generated",
+      "last_written_hash": "b218e11cef6763f6c22be84d9f778ac20f5dcfb9dc64126ddd5ba8babee4b04b"
+    },
+    "common/scripted_guis/DI_title_manager_domiciles_sgui.txt": {
+      "kind": "generated",
+      "last_written_hash": "9cccc33202afa826d35c5c8d74a457baa415bae9a5a68da6ac8b0e8880a724d3"
+    },
+    "common/scripted_triggers/DI_title_manager_domiciles_triggers.txt": {
+      "kind": "generated",
+      "last_written_hash": "2122e13d76780fe1e0cfc7b893e4b6412ec2104773ac13ccd8a90d0955a7dcce"
+    },
+    "localization/english/gui/DI_title_manager_domiciles_l_english.yml": {
+      "kind": "generated",
+      "last_written_hash": "203862ca78aea75da2694c7bc063174432c6bde8eba963911f8714bed106d210"
+    },
+    "localization/french/gui/DI_title_manager_domiciles_l_french.yml": {
+      "kind": "generated",
+      "last_written_hash": "bff5faebb59a22ccc48aa72555d2008a1bf86c3a70c1c56c18e209d8d37370b4"
+    },
+    "localization/german/gui/DI_title_manager_domiciles_l_german.yml": {
+      "kind": "generated",
+      "last_written_hash": "f9564476ec8f8fa97d80d65583610de840a18b8221538d87bd0ecaf0cb4e0721"
+    },
+    "localization/spanish/gui/DI_title_manager_domiciles_l_spanish.yml": {
+      "kind": "generated",
+      "last_written_hash": "df3fd7dd99f0212c01068905b4c71a1aaf7796242600f869688ef98fe601fb13"
+    },
+    "localization/russian/gui/DI_title_manager_domiciles_l_russian.yml": {
+      "kind": "generated",
+      "last_written_hash": "f87beac47af572b604aa35d6bbce5ac5257f3e144881662a61555e7e65a79766"
+    },
+    "localization/simp_chinese/gui/DI_title_manager_domiciles_l_simp_chinese.yml": {
+      "kind": "generated",
+      "last_written_hash": "b90cb62d859a2844f262fb4bdd835fd8f5d84ebc21a61b3e5109679e4a15a1ac"
+    },
+    "localization/korean/gui/DI_title_manager_domiciles_l_korean.yml": {
+      "kind": "generated",
+      "last_written_hash": "ba934e40cf6fdac33ed0f893d3b7b8085509f1ead94b3fadb0e12f89cc31d60d"
+    },
+    "localization/japanese/gui/DI_title_manager_domiciles_l_japanese.yml": {
+      "kind": "generated",
+      "last_written_hash": "c4f9424aff4be2b53ed6f6d76567c3e32fc9f66206518b0b195ff8368a1b3ffe"
+    },
+    "localization/polish/gui/DI_title_manager_domiciles_l_polish.yml": {
+      "kind": "generated",
+      "last_written_hash": "cbc5160ebb64a81af5791583c084be29bd3f31454643d91838085b3e7585e213"
     }
   }
 }

@@ -17,8 +17,9 @@ DI_huscarl_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -62,8 +63,9 @@ DI_landsknecht_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -107,8 +109,9 @@ DI_longbowmen_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -152,8 +155,9 @@ DI_goedendag_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -197,8 +201,9 @@ DI_gendarme_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -242,8 +247,9 @@ DI_chasseur_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -287,8 +293,9 @@ DI_picchieri_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -332,8 +339,9 @@ DI_praetorian_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -377,8 +385,9 @@ DI_caballero_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -422,8 +431,9 @@ DI_monaspa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -467,8 +477,9 @@ DI_cataphract_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -512,8 +523,9 @@ DI_hobelar_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -557,8 +569,9 @@ DI_schiltron_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -602,8 +615,9 @@ DI_metsanvartija_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -647,8 +661,9 @@ DI_horse_archers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -692,8 +707,9 @@ DI_ayyar_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -737,8 +753,9 @@ DI_mubarizun_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -782,8 +799,9 @@ DI_mulaththamun_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -827,8 +845,9 @@ DI_archers_of_the_nile_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -872,8 +891,9 @@ DI_paiks_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -917,8 +937,9 @@ DI_druzhina_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -962,8 +983,9 @@ DI_hussar_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1007,8 +1029,9 @@ DI_horn_warrior_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1052,8 +1075,9 @@ DI_bush_hunter_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1097,8 +1121,9 @@ DI_shomer_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1142,8 +1167,9 @@ DI_garudas_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1187,8 +1213,9 @@ DI_khandayat_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1232,8 +1259,9 @@ DI_mountaineer_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1277,8 +1305,9 @@ DI_sahel_horsemen_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1322,8 +1351,9 @@ DI_guinea_warrior_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1367,8 +1397,9 @@ DI_sarawit_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1412,8 +1443,9 @@ DI_abudrar_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1457,8 +1489,9 @@ DI_zbrojnosh_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1502,8 +1535,9 @@ DI_palace_guards_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1547,8 +1581,9 @@ DI_shenbigong_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1592,8 +1627,9 @@ DI_guanch_vaulter_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1637,8 +1673,9 @@ DI_teulu_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1682,8 +1719,9 @@ DI_asawira_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1727,8 +1765,9 @@ DI_tarkhan_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1772,8 +1811,9 @@ DI_zupin_warrior_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1817,8 +1857,9 @@ DI_tawashi_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1862,8 +1903,9 @@ DI_order_serjeants_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1907,8 +1949,9 @@ DI_order_knights_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1952,8 +1995,9 @@ DI_light_footmen_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -1997,8 +2041,9 @@ DI_bowmen_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2042,8 +2087,9 @@ DI_light_horsemen_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2087,8 +2133,9 @@ DI_pikemen_unit_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2132,8 +2179,9 @@ DI_armored_footmen_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2177,8 +2225,9 @@ DI_onager_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2222,8 +2271,9 @@ DI_armored_horsemen_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2267,8 +2317,9 @@ DI_mangonel_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2312,8 +2363,9 @@ DI_crossbowmen_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2357,8 +2409,9 @@ DI_trebuchet_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2402,8 +2455,9 @@ DI_bombard_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2447,8 +2501,9 @@ DI_handgunners_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2492,8 +2547,9 @@ DI_house_guard_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2537,8 +2593,9 @@ DI_pikemen_militia_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2582,8 +2639,9 @@ DI_camel_rider_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2627,8 +2685,9 @@ DI_war_elephant_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2672,8 +2731,9 @@ DI_accolade_maa_archers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2717,8 +2777,9 @@ DI_accolade_maa_skirmishers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2762,8 +2823,9 @@ DI_accolade_maa_pikes_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2807,8 +2869,9 @@ DI_accolade_maa_outriders_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2852,8 +2915,9 @@ DI_accolade_maa_vanguards_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2897,8 +2961,9 @@ DI_accolade_maa_lancers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2942,8 +3007,9 @@ DI_accolade_maa_crossbowers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -2987,8 +3053,9 @@ DI_accolade_maa_cameliers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3032,8 +3099,9 @@ DI_accolade_maa_elephantiers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3077,8 +3145,9 @@ DI_accolade_maa_horse_archers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3122,8 +3191,9 @@ DI_accolade_maa_handgunners_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3167,8 +3237,9 @@ DI_vigmen_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3212,8 +3283,9 @@ DI_bondi_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3257,8 +3329,9 @@ DI_varangian_veterans_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3302,8 +3375,9 @@ DI_jomsviking_pirates_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3347,8 +3421,9 @@ DI_ayrudzi_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3392,8 +3467,9 @@ DI_conrois_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3437,8 +3513,9 @@ DI_akritai_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3482,8 +3559,9 @@ DI_ballistrai_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3527,8 +3605,9 @@ DI_skoutatoi_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3572,8 +3651,9 @@ DI_varangian_guards_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3617,8 +3697,9 @@ DI_handpicked_faithful_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3662,8 +3743,9 @@ DI_maa_bandits_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3707,8 +3789,9 @@ DI_maa_poachers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3752,8 +3835,9 @@ DI_maa_marauders_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3797,8 +3881,9 @@ DI_maa_thieves_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3842,8 +3927,9 @@ DI_nomadic_riders_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3887,8 +3973,9 @@ DI_torch_bearers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3932,8 +4019,9 @@ DI_kheshig_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -3977,8 +4065,9 @@ DI_steppe_raiders_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4022,8 +4111,9 @@ DI_heavy_horse_archers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4067,8 +4157,9 @@ DI_nomad_lancers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4112,8 +4203,9 @@ DI_mangudai_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4157,8 +4249,9 @@ DI_cataphract_archers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4202,8 +4295,9 @@ DI_maturkan_warriors_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4247,8 +4341,9 @@ DI_emishi_horse_archers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4292,8 +4387,9 @@ DI_japanese_horse_archers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4337,8 +4433,9 @@ DI_warrior_monks_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4382,8 +4479,9 @@ DI_fire_lancers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4427,8 +4525,9 @@ DI_gakgung_archers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4472,8 +4571,9 @@ DI_ballista_elephant_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4517,8 +4617,9 @@ DI_pesilat_warriors_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4562,8 +4663,9 @@ DI_samurai_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4607,8 +4709,9 @@ DI_zhanmadao_infantry_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4652,8 +4755,9 @@ DI_black_armor_cavalry_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4697,8 +4801,9 @@ DI_tiefutu_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4742,8 +4847,9 @@ DI_burenjia_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4787,8 +4893,9 @@ DI_rocket_carts_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4832,8 +4939,9 @@ DI_ballista_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4877,8 +4985,9 @@ DI_cloud_ladder_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4922,8 +5031,9 @@ DI_siege_tower_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -4967,8 +5077,9 @@ DI_cannon_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5012,8 +5123,9 @@ DI_POD_controlled_animals_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5057,8 +5169,9 @@ DI_POD_ronin_hatamoto_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5102,8 +5215,9 @@ DI_POD_ronin_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5147,8 +5261,9 @@ DI_POD_yumihiki_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5192,8 +5307,9 @@ DI_POD_yumihiki_riders_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5237,8 +5353,9 @@ DI_POD_sojutsuka_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5282,8 +5399,9 @@ DI_POD_sojutsuka_riders_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5327,8 +5445,9 @@ DI_POD_teppo_gunners_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5372,8 +5491,9 @@ DI_wolves_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5417,8 +5537,9 @@ DI_snakes_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5462,8 +5583,9 @@ DI_bats_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5507,8 +5629,9 @@ DI_rats_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5552,8 +5675,9 @@ DI_insects_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5597,8 +5721,9 @@ DI_scorpions_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5642,8 +5767,9 @@ DI_crocodiles_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5687,8 +5813,9 @@ DI_bears_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5732,8 +5859,9 @@ DI_lions_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5777,8 +5905,9 @@ DI_tigers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5822,8 +5951,9 @@ DI_bulls_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5867,8 +5997,9 @@ DI_horses_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5912,8 +6043,9 @@ DI_camels_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -5957,8 +6089,9 @@ DI_stags_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6002,8 +6135,9 @@ DI_goats_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6047,8 +6181,9 @@ DI_rams_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6092,8 +6227,9 @@ DI_boars_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6137,8 +6273,9 @@ DI_monkeys_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6182,8 +6319,9 @@ DI_cats_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6227,8 +6365,9 @@ DI_foxes_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6272,8 +6411,9 @@ DI_raptors_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6317,8 +6457,9 @@ DI_geese_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6362,8 +6503,9 @@ DI_owls_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6407,8 +6549,9 @@ DI_ravens_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6452,8 +6595,9 @@ DI_toads_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6497,8 +6641,9 @@ DI_cockatrices_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6542,8 +6687,9 @@ DI_drake_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6587,8 +6733,9 @@ DI_orm_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6632,8 +6779,9 @@ DI_wyverns_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6677,8 +6825,9 @@ DI_lindworm_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6722,8 +6871,9 @@ DI_amphiptere_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6767,8 +6917,9 @@ DI_sphinx_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6812,8 +6963,9 @@ DI_fu_guardian_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6857,8 +7009,9 @@ DI_feng_huang_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6902,8 +7055,9 @@ DI_gryphon_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6947,8 +7101,9 @@ DI_hippocampi_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -6992,8 +7147,9 @@ DI_hippogryph_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7037,8 +7193,9 @@ DI_manticore_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7082,8 +7239,9 @@ DI_pegasus_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7127,8 +7285,9 @@ DI_peryton_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7172,8 +7331,9 @@ DI_phoboros_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7217,8 +7377,9 @@ DI_roc_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7262,8 +7423,9 @@ DI_sea_serpent_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7307,8 +7469,9 @@ DI_shadhavar_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7352,8 +7515,9 @@ DI_simurgh_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7397,8 +7561,9 @@ DI_umkovu_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7442,8 +7607,9 @@ DI_unicorn_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7487,8 +7653,9 @@ DI_wilde_beast_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7532,8 +7699,9 @@ DI_animal_simulacra_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7577,8 +7745,9 @@ DI_sebau_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7622,8 +7791,9 @@ DI_pharaohs_sentry_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7667,8 +7837,9 @@ DI_stone_lions_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7712,8 +7883,9 @@ DI_illusionary_combatants_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7757,8 +7929,9 @@ DI_enochian_guards_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7802,8 +7975,9 @@ DI_maryannu_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7847,8 +8021,9 @@ DI_romani_scouts_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7892,8 +8067,9 @@ DI_hoplites_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7937,8 +8113,9 @@ DI_companion_cavalry_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -7982,8 +8159,9 @@ DI_blessed_shomer_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8027,8 +8205,9 @@ DI_ghouls_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8072,8 +8251,9 @@ DI_szlachta_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8117,8 +8297,9 @@ DI_POD_asakku_war_forms_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8162,8 +8343,9 @@ DI_vozhd_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8207,8 +8389,9 @@ DI_ghouled_cavalry_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8252,8 +8435,9 @@ DI_serpentis_monsters_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8297,8 +8481,9 @@ DI_gargoyle_warriors_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8342,8 +8527,9 @@ DI_gargoyle_sentinels_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8387,8 +8573,9 @@ DI_gargoyle_scouts_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8432,8 +8619,9 @@ DI_gargoyle_razorbats_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8477,8 +8665,9 @@ DI_massvampires_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8522,8 +8711,9 @@ DI_massghouls_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8567,8 +8757,9 @@ DI_thinbloods_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8612,8 +8803,9 @@ DI_hidden_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8657,8 +8849,9 @@ DI_walker_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8702,8 +8895,9 @@ DI_shambler_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8747,8 +8941,9 @@ DI_skeletons_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8792,8 +8987,9 @@ DI_dragons_teeth_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8837,8 +9033,9 @@ DI_golems_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8882,8 +9079,9 @@ DI_guardians_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8927,8 +9125,9 @@ DI_homunculus_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -8972,8 +9171,9 @@ DI_ghul_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9017,8 +9217,9 @@ DI_harpy_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9062,8 +9263,9 @@ DI_seabishop_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9107,8 +9309,9 @@ DI_vodayany_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9152,8 +9355,9 @@ DI_sirens_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9197,8 +9401,9 @@ DI_blood_thralls_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9242,8 +9447,9 @@ DI_shades_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9287,8 +9493,9 @@ DI_wraiths_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9332,8 +9539,9 @@ DI_spectres_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9377,8 +9585,9 @@ DI_the_reavers_of_ur_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9422,8 +9631,9 @@ DI_unwholesome_nightmare_inducing_ghost_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9467,8 +9677,9 @@ DI_unrighteous_cult_leading_ghost_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9512,8 +9723,9 @@ DI_soldiers_of_the_emperor_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9557,8 +9769,9 @@ DI_bureaucrats_of_jade_palace_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9602,8 +9815,9 @@ DI_demon_jailer_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9647,8 +9861,9 @@ DI_shadow_beasts_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9692,8 +9907,9 @@ DI_hungry_shade_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9737,8 +9953,9 @@ DI_phantasies_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9782,8 +9999,9 @@ DI_deliriums_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9827,8 +10045,9 @@ DI_legendaries_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9872,8 +10091,9 @@ DI_angelics_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9917,8 +10137,9 @@ DI_demonics_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -9962,8 +10183,9 @@ DI_archangelics_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10007,8 +10229,9 @@ DI_archdemonics_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10052,8 +10275,9 @@ DI_djinn_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10097,8 +10321,9 @@ DI_wyrds_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10142,8 +10367,9 @@ DI_ailerons_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10187,8 +10413,9 @@ DI_cerements_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10232,8 +10459,9 @@ DI_kraken_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10277,8 +10505,9 @@ DI_mourners_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10322,8 +10551,9 @@ DI_shroudrippers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10367,8 +10597,9 @@ DI_tindelhounds_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10412,8 +10643,9 @@ DI_sidhe_wild_hunt_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10457,8 +10689,9 @@ DI_troll_berserkers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10502,8 +10735,9 @@ DI_nuckelavee_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10547,8 +10781,9 @@ DI_duergar_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10592,8 +10827,9 @@ DI_skoggra_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10637,8 +10873,9 @@ DI_ovinniks_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10682,8 +10919,9 @@ DI_brownies_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10727,8 +10965,9 @@ DI_night_elves_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10772,8 +11011,9 @@ DI_goblins_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10817,8 +11057,9 @@ DI_malicious_faerie_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10862,8 +11103,9 @@ DI_giants_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10907,8 +11149,9 @@ DI_nervosa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10952,8 +11195,9 @@ DI_monster_under_the_bed_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -10997,8 +11241,9 @@ DI_nocnitsa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11042,8 +11287,9 @@ DI_sprites_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11087,8 +11333,9 @@ DI_monsters_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11132,8 +11379,9 @@ DI_feral_chimera_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11177,8 +11425,9 @@ DI_urban_legends_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11222,8 +11471,9 @@ DI_tarrkel_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11267,8 +11517,9 @@ DI_fire_salamanders_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11312,8 +11563,9 @@ DI_mist_dragons_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11357,8 +11609,9 @@ DI_firebirds_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11402,8 +11655,9 @@ DI_twilight_light_footmen_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11447,8 +11701,9 @@ DI_midnight_light_footmen_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11492,8 +11747,9 @@ DI_twilight_archers_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11537,8 +11793,9 @@ DI_midnight_archers_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11582,8 +11839,9 @@ DI_twilight_light_horsemen_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11627,8 +11885,9 @@ DI_midnight_light_horsemen_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11672,8 +11931,9 @@ DI_twilight_pikemen_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11717,8 +11977,9 @@ DI_midnight_pikemen_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11762,8 +12023,9 @@ DI_twilight_armored_footmen_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11807,8 +12069,9 @@ DI_midnight_armored_footmen_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11852,8 +12115,9 @@ DI_twilight_armored_horsemen_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11897,8 +12161,9 @@ DI_midnight_armored_horsemen_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11942,8 +12207,9 @@ DI_ban_ren_guei_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -11987,8 +12253,9 @@ DI_mob_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12032,8 +12299,9 @@ DI_poachers_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12077,8 +12345,9 @@ DI_outriders_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12122,8 +12391,9 @@ DI_rabble_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12167,8 +12437,9 @@ DI_retainers_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12212,8 +12483,9 @@ DI_disgraced_nobles_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12257,8 +12529,9 @@ DI_neteru_slingers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12302,8 +12575,9 @@ DI_neteru_medjay_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12347,8 +12621,9 @@ DI_neteru_khopesh_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12392,8 +12667,9 @@ DI_neteru_tomb_guard_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12437,8 +12713,9 @@ DI_lesser_ushabti_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12482,8 +12759,9 @@ DI_medium_ushabti_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12527,8 +12805,9 @@ DI_overseer_ushabti_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12572,8 +12851,9 @@ DI_great_ushabti_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12617,8 +12897,9 @@ DI_guard_ushabti_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12662,8 +12943,9 @@ DI_terracottan_fodder_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12707,8 +12989,9 @@ DI_terracottan_warriors_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12752,8 +13035,9 @@ DI_terracottan_scouts_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12797,8 +13081,9 @@ DI_terracottan_knights_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12842,8 +13127,9 @@ DI_terracottan_guards_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12887,8 +13173,9 @@ DI_flagellants_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12932,8 +13219,9 @@ DI_chanters_cultists_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -12977,8 +13265,9 @@ DI_silver_hunters_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13022,8 +13311,9 @@ DI_coffin_makers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13067,8 +13357,9 @@ DI_guardian_angels_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13112,8 +13403,9 @@ DI_unfettered_phantoms_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13157,8 +13449,9 @@ DI_vigiles_francia_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13202,8 +13495,9 @@ DI_faydits_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13247,8 +13541,9 @@ DI_centuries_epines_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13292,8 +13587,9 @@ DI_white_company_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13337,8 +13633,9 @@ DI_fellowship_lady_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13382,8 +13679,9 @@ DI_order_chanticleer_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13427,8 +13725,9 @@ DI_dispossessed_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13472,8 +13771,9 @@ DI_order_star_morning_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13517,8 +13817,9 @@ DI_order_crooked_cross_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13562,8 +13863,9 @@ DI_order_bitter_ashes_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13607,8 +13909,9 @@ DI_order_of_vengeance_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13652,8 +13955,9 @@ DI_leper_knights_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13697,8 +14001,9 @@ DI_the_unblooded_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13742,8 +14047,9 @@ DI_mahgrib_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13787,8 +14093,9 @@ DI_banu_sasan_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13832,8 +14139,9 @@ DI_the_wardens_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13877,8 +14185,9 @@ DI_order_twilight_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13922,8 +14231,9 @@ DI_knights_black_cross_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -13967,8 +14277,9 @@ DI_knights_avalon_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14012,8 +14323,9 @@ DI_woodwose_savages_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14057,8 +14369,9 @@ DI_knights_shroud_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14102,8 +14415,9 @@ DI_knights_blood_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14147,8 +14461,9 @@ DI_valkyries_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14192,8 +14507,9 @@ DI_order_rose_sable_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14237,8 +14553,9 @@ DI_knights_rose_sable_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14282,8 +14599,9 @@ DI_disciples_anubis_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14327,8 +14645,9 @@ DI_disciples_anubis_maa_upgraded_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14372,8 +14691,9 @@ DI_warrior_setites_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14417,8 +14737,9 @@ DI_lions_rodrigo_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14462,8 +14783,9 @@ DI_ravnos_kshatriya_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14507,8 +14829,9 @@ DI_lamia_warmaidens_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14552,8 +14875,9 @@ DI_ruck_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14597,8 +14921,9 @@ DI_agitators_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14642,8 +14967,9 @@ DI_corsairs_lasombra_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14687,8 +15013,9 @@ DI_knights_jordi_alfama_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14732,8 +15059,9 @@ DI_salubri_warriors_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14777,8 +15105,9 @@ DI_web_assassins_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14822,8 +15151,9 @@ DI_tmr_column_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14867,8 +15197,9 @@ DI_ravnos_purified_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14912,8 +15243,9 @@ DI_anda_jagun_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -14957,8 +15289,9 @@ DI_twice_crimson_tigers_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15002,8 +15335,9 @@ DI_polong_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15047,8 +15381,9 @@ DI_hungry_red_dragons_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15092,8 +15427,9 @@ DI_wayang_kulit_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15137,8 +15473,9 @@ DI_lianfang_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15182,8 +15519,9 @@ DI_triumphant_hares_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15227,8 +15565,9 @@ DI_majestic_warriors_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15272,8 +15611,9 @@ DI_dark_jade_lovers_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15317,8 +15657,9 @@ DI_still_earth_flowers_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15362,8 +15703,9 @@ DI_jade_mask_ghost_killers_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15407,8 +15749,9 @@ DI_xiang_qi_masters_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15452,8 +15795,9 @@ DI_black_pearl_masters_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15497,8 +15841,9 @@ DI_keepers_black_metal_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15542,8 +15887,9 @@ DI_kataragama_chosen_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15587,8 +15933,9 @@ DI_jade_warriors_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15632,8 +15979,9 @@ DI_lotus_mist_warriors_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15677,8 +16025,9 @@ DI_children_sita_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15722,8 +16071,9 @@ DI_celestial_guard_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15767,8 +16117,9 @@ DI_kabalyeru_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15812,8 +16163,9 @@ DI_fighting_cloud_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15857,8 +16209,9 @@ DI_illusion_shattering_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15902,8 +16255,9 @@ DI_disciples_riyan_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15947,8 +16301,9 @@ DI_heaven_hell_legion_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -15992,8 +16347,9 @@ DI_dragon_fiends_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16037,8 +16393,9 @@ DI_maryb_dream_host_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16082,8 +16439,9 @@ DI_kinfolk_militia_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16127,8 +16485,9 @@ DI_kinfolk_leeches_hunters_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16172,8 +16531,9 @@ DI_kinfolk_outriders_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16217,8 +16577,9 @@ DI_amazons_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16262,8 +16623,9 @@ DI_kinfolk_defenders_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16307,8 +16669,9 @@ DI_woad_raider_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16352,8 +16715,9 @@ DI_uktena_roadrunners_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16397,8 +16761,9 @@ DI_berserkers_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16442,8 +16807,9 @@ DI_ratha_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16487,8 +16853,9 @@ DI_battlescarred_fera_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16532,8 +16899,9 @@ DI_skull_pigs_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16577,8 +16945,9 @@ DI_cliath_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16622,8 +16991,9 @@ DI_amazons_diana_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16667,8 +17037,9 @@ DI_children_of_cluid_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16712,8 +17083,9 @@ DI_swarm_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16757,8 +17129,9 @@ DI_imminent_strike_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16802,8 +17175,9 @@ DI_herne_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16847,8 +17221,9 @@ DI_wendigo_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16892,8 +17267,9 @@ DI_mactire_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16937,8 +17313,9 @@ DI_mjolnir_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -16982,8 +17359,9 @@ DI_predator_kings_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17027,8 +17405,9 @@ DI_bringers_light_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17072,8 +17451,9 @@ DI_hakken_samurai_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17117,8 +17497,9 @@ DI_daggers_nut_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17162,8 +17543,9 @@ DI_royal_guard_sf_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17207,8 +17589,9 @@ DI_heavenlysuccessors_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17252,8 +17635,9 @@ DI_luperci_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17297,8 +17681,9 @@ DI_tekhmet_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17342,8 +17727,9 @@ DI_children_saraam_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17387,8 +17773,9 @@ DI_warriors_ubastet_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17432,8 +17819,9 @@ DI_samhach_bane_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17477,8 +17865,9 @@ DI_durga_chosen_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17522,8 +17911,9 @@ DI_seline_pride_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17567,8 +17957,9 @@ DI_danaa_runners_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17612,8 +18003,9 @@ DI_mokole_hatchlings_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17657,8 +18049,9 @@ DI_primal_saurians_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17702,8 +18095,9 @@ DI_bronzescales_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17747,8 +18141,9 @@ DI_hidden_fangs_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17792,8 +18187,9 @@ DI_sleeping_dragons_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17837,8 +18233,9 @@ DI_army_aten_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17882,8 +18279,9 @@ DI_whitewolves_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17927,8 +18325,9 @@ DI_royal_crocodiles_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -17972,8 +18371,9 @@ DI_archators_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18017,8 +18417,9 @@ DI_dipeltas_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18062,8 +18463,9 @@ DI_avithons_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18107,8 +18509,9 @@ DI_dicravenators_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18152,8 +18555,9 @@ DI_rhincanthuses_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18197,8 +18601,9 @@ DI_baroceratops_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18242,8 +18647,9 @@ DI_dracomuses_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18287,8 +18693,9 @@ DI_archeorexes_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18332,8 +18739,9 @@ DI_dryptoraptors_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18377,8 +18785,9 @@ DI_zmei_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18422,8 +18831,9 @@ DI_the_lost_ancients_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18467,8 +18877,9 @@ DI_war_avatar_of_great_fenris_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18512,8 +18923,9 @@ DI_the_unnamable_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18557,8 +18969,9 @@ DI_dragons_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18602,8 +19015,9 @@ DI_the_leviathan_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18647,8 +19061,9 @@ DI_the_dragon_kung_kung_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18692,8 +19107,9 @@ DI_celestial_army_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18737,8 +19153,9 @@ DI_minion_of_the_divine_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18782,8 +19199,9 @@ DI_envy_dragon_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18827,8 +19245,9 @@ DI_gluttony_dragon_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18872,8 +19291,9 @@ DI_greed_dragon_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18917,8 +19337,9 @@ DI_lust_dragon_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -18962,8 +19383,9 @@ DI_pride_dragon_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19007,8 +19429,9 @@ DI_sloth_dragon_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19052,8 +19475,9 @@ DI_wrath_dragon_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19097,8 +19521,9 @@ DI_demons_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19142,8 +19567,9 @@ DI_demonic_thralls_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19187,8 +19613,9 @@ DI_demonhound_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19232,8 +19659,9 @@ DI_imps_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19277,8 +19705,9 @@ DI_lucifergia_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19322,8 +19751,9 @@ DI_malebranche_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19367,8 +19797,9 @@ DI_war_servitors_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19412,8 +19843,9 @@ DI_black_blood_tribe_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19457,8 +19889,9 @@ DI_shikome_assassin_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19502,8 +19935,9 @@ DI_kumo_huntress_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19547,8 +19981,9 @@ DI_raksha_of_ravana_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19592,8 +20027,9 @@ DI_the_children_of_tou_mou_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19637,8 +20073,9 @@ DI_mikaboshis_demons_of_iron_and_violence_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19682,8 +20119,9 @@ DI_shinjuku_undercity_scavengers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19727,8 +20165,9 @@ DI_fat_striders_of_the_hell_of_boiling_oil_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19772,8 +20211,9 @@ DI_the_unfaced_ones_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19817,8 +20257,9 @@ DI_the_guardians_yomi_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19862,8 +20303,9 @@ DI_wu_huas_corpse_tiger_demons_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19907,8 +20349,9 @@ DI_kani_no_jingoku_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19952,8 +20395,9 @@ DI_generic_servitor_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -19997,8 +20441,9 @@ DI_aughisky_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20042,8 +20487,9 @@ DI_incubus_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20087,8 +20533,9 @@ DI_succubus_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20132,8 +20579,9 @@ DI_maniacs_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20177,8 +20625,9 @@ DI_guards_guards_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20222,8 +20671,9 @@ DI_brigands_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20267,8 +20717,9 @@ DI_ghouled_cultists_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20312,8 +20763,9 @@ DI_cultists_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20357,8 +20809,9 @@ DI_musketmen_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20402,8 +20855,9 @@ DI_witchhunters_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20447,8 +20901,9 @@ DI_knights_templar_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20492,8 +20947,9 @@ DI_knights_hospitaler_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20537,8 +20993,9 @@ DI_teutonic_knights_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20582,8 +21039,9 @@ DI_knights_calatrava_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20627,8 +21085,9 @@ DI_knights_santiago_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20672,8 +21131,9 @@ DI_knights_livonia_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20717,8 +21177,9 @@ DI_knights_st_thomas_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20762,8 +21223,9 @@ DI_knights_st_catherine_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20807,8 +21269,9 @@ DI_knights_st_helena_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20852,8 +21315,9 @@ DI_chitterers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20897,8 +21361,9 @@ DI_reapers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20942,8 +21407,9 @@ DI_skin_eaters_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -20987,8 +21453,9 @@ DI_vampires_hunters_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21032,8 +21499,9 @@ DI_demons_hunters_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21077,8 +21545,9 @@ DI_monsters_hunters_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21122,8 +21591,9 @@ DI_dazbog_hunters_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21167,8 +21637,9 @@ DI_sheddim_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21212,8 +21683,9 @@ DI_black_crows_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21257,8 +21729,9 @@ DI_heartbreakers_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21302,8 +21775,9 @@ DI_altin_cavalry_maa_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21347,8 +21821,9 @@ DI_jagglings_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21392,8 +21867,9 @@ DI_water_spirits_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21437,8 +21913,9 @@ DI_animated_tree_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21482,8 +21959,9 @@ DI_fire_elemental_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21527,8 +22005,9 @@ DI_air_elemental_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21572,8 +22051,9 @@ DI_water_elemental_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21617,8 +22097,9 @@ DI_earth_elemental_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21662,8 +22143,9 @@ DI_electricity_elemental_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21707,8 +22189,9 @@ DI_metal_elemental_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21752,8 +22235,9 @@ DI_wood_elemental_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21797,8 +22281,9 @@ DI_hounds_luna_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21842,8 +22327,9 @@ DI_stormcrows_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21887,8 +22373,9 @@ DI_apis_minotaurs_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21932,8 +22419,9 @@ DI_camazotz_megachiropteras_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -21977,8 +22465,9 @@ DI_grondr_daeodons_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22022,8 +22511,9 @@ DI_scrags_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22067,8 +22557,9 @@ DI_rat_headed_dragonfly_demon_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22112,8 +22603,9 @@ DI_sleeper_seducing_bane_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22157,8 +22649,9 @@ DI_face_robe_demon_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22202,8 +22695,9 @@ DI_hoglings_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22247,8 +22741,9 @@ DI_furmlings_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22292,8 +22787,9 @@ DI_hrugglings_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22337,8 +22833,9 @@ DI_wakshaani_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22382,8 +22879,9 @@ DI_phantasmi_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22427,8 +22925,9 @@ DI_bitter_rages_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22472,8 +22971,9 @@ DI_meat_puppets_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22517,8 +23017,9 @@ DI_shade_spiders_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22562,8 +23063,9 @@ DI_gray_masses_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22607,8 +23109,9 @@ DI_thinbones_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22652,8 +23155,9 @@ DI_glutton_worms_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22697,8 +23201,9 @@ DI_liderci_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {
@@ -22742,8 +23247,9 @@ DI_nexus_crawlers_effect = {
 			limit = {
 				scope:DI_story = { has_variable = DI_pinned_char_var }
 			}
-			every_living_character = {
-				limit = { has_character_flag = pinned_for_edit }
+			every_in_list = {
+				variable = pinned_characters
+				limit = { is_alive = yes }
 				save_scope_as = target
 
 				spawn_army = {

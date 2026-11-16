@@ -4262,6 +4262,27 @@ DI_error_suppression.1 = {
         DI_fix_variable_error = { X = DI_dip_pinned_wars }
         DI_fix_variable_error = { X = DI_dip_primary_wars }
         DI_fix_variable_error = { X = DI_diplomacy_value }
+        DI_fix_variable_error = { X = DI_dm_building_level }
+        DI_fix_variable_error = { X = DI_dm_candidate_count }
+        DI_fix_variable_error = { X = DI_dm_candidates }
+        DI_fix_variable_error = { X = DI_dm_changed_count }
+        DI_fix_variable_error = { X = DI_dm_filter_all }
+        DI_fix_variable_error = { X = DI_dm_filter_choice }
+        DI_fix_variable_error = { X = DI_dm_filter_choices }
+        DI_fix_variable_error = { X = DI_dm_filter_schema }
+        DI_fix_variable_error = { X = DI_dm_filter_type_camp }
+        DI_fix_variable_error = { X = DI_dm_filter_type_east_asian_estate }
+        DI_fix_variable_error = { X = DI_dm_filter_type_ecclesiastical_domicile }
+        DI_fix_variable_error = { X = DI_dm_filter_type_estate }
+        DI_fix_variable_error = { X = DI_dm_filter_type_haven_landed }
+        DI_fix_variable_error = { X = DI_dm_filter_type_japanese_manor }
+        DI_fix_variable_error = { X = DI_dm_filter_type_yurt }
+        DI_fix_variable_error = { X = DI_dm_retained }
+        DI_fix_variable_error = { X = DI_dm_selected }
+        DI_fix_variable_error = { X = DI_dm_selected_count }
+        DI_fix_variable_error = { X = DI_dm_shown }
+        DI_fix_variable_error = { X = DI_dm_shown_count }
+        DI_fix_variable_error = { X = DI_dm_sources }
         DI_fix_variable_error = { X = DI_doctrine_to_replace }
         DI_fix_variable_error = { X = DI_fame_traits }
         DI_fix_variable_error = { X = DI_fe_add_tenet_mode }
@@ -4502,6 +4523,7 @@ DI_error_suppression.1 = {
         DI_fix_variable_error = { X = DI_pinned_count }
         DI_fix_variable_error = { X = DI_pinned_titles }
         DI_fix_variable_error = { X = DI_pinned_traits }
+        DI_fix_variable_error = { X = DI_pins_live_snapshot }
         DI_fix_variable_error = { X = DI_potential_friend }
         DI_fix_variable_error = { X = DI_potential_lover }
         DI_fix_variable_error = { X = DI_potential_rival }
@@ -4595,6 +4617,7 @@ DI_error_suppression.1 = {
         DI_fix_variable_error = { X = DI_tm_filter_control }
         DI_fix_variable_error = { X = DI_tm_filter_development }
         DI_fix_variable_error = { X = DI_tm_filter_domain }
+        DI_fix_variable_error = { X = DI_tm_province_seen_titles }
         DI_fix_variable_error = { X = DI_tm_source_counties }
         DI_fix_variable_error = { X = DI_tracked_traits }
         DI_fix_variable_error = { X = DI_tradition_picker_combat }
