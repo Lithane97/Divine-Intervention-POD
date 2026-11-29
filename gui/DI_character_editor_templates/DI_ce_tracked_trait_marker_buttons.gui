@@ -10,8 +10,8 @@
     type widget_DI_tracked_trait_marker_buttons = widget
     {
         parentanchor = center
-        size = { 0 40 }
-        position = { -15 5 }
+        size = { 30 40 }
+        position = { 0 5 }
         allow_outside = yes
 
         DI_tracked_trait_marker_button = {
@@ -21,249 +21,273 @@
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag(TraitLevelTrack.GetName)).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # ashen_ambassador
+        # lifestyle_merchant: artisan
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_ashen_ambassador'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'lifestyle_merchant'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_artisan')))]"
+            datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
+            raw_text = "[TraitLevelTrackEntry.GetLevel]"
+            onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('artisan')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
+        }
+
+        # ashen_adventurer: ashen_ambassador
+        DI_tracked_trait_marker_button = {
+            visible = "[And(EqualTo_string(Trait.GetKey, 'ashen_adventurer'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_ashen_ambassador')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('ashen_ambassador')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # ashen_caravan
+        # ashen_adventurer: ashen_caravan
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_ashen_caravan'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'ashen_adventurer'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_ashen_caravan')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('ashen_caravan')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # ashen_cult
+        # ashen_adventurer: ashen_cult
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_ashen_cult'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'ashen_adventurer'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_ashen_cult')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('ashen_cult')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # ashen_grandmaster
+        # ashen_adventurer: ashen_grandmaster
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_ashen_grandmaster'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'ashen_adventurer'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_ashen_grandmaster')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('ashen_grandmaster')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # aye
+        # laibon_spirit: aye
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_aye'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'laibon_spirit'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_aye')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('aye')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # bandit
+        # gallowsbait: bandit
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_bandit'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'gallowsbait'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_bandit')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('bandit')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # bow
+        # tourney_participant: bow
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_bow'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'tourney_participant'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_bow')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('bow')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # brewing
+        # pod_crafter: brewing
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_brewing'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'pod_crafter'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_brewing')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('brewing')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # danger
+        # lifestyle_merchant: caravaneer
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_danger'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'lifestyle_merchant'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_caravaneer')))]"
+            datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
+            raw_text = "[TraitLevelTrackEntry.GetLevel]"
+            onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('caravaneer')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
+        }
+
+        # lifestyle_merchant: creditor
+        DI_tracked_trait_marker_button = {
+            visible = "[And(EqualTo_string(Trait.GetKey, 'lifestyle_merchant'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_creditor')))]"
+            datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
+            raw_text = "[TraitLevelTrackEntry.GetLevel]"
+            onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('creditor')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
+        }
+
+        # lifestyle_traveler: danger
+        DI_tracked_trait_marker_button = {
+            visible = "[And(EqualTo_string(Trait.GetKey, 'lifestyle_traveler'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_danger')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('danger')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # elixir_of_eternal_life
+        # eternal_rebirth_seeker: elixir_of_eternal_life
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_elixir_of_eternal_life'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'eternal_rebirth_seeker'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_elixir_of_eternal_life')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('elixir_of_eternal_life')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # enhancing
+        # pod_crafter: enhancing
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_enhancing'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'pod_crafter'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_enhancing')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('enhancing')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # falconer
+        # lifestyle_hunter: falconer
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_falconer'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'lifestyle_hunter'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_falconer')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('falconer')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # fetter
+        # wraith: fetter
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_fetter'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'wraith'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_fetter')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('fetter')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # fetter_resolved
+        # wraith: fetter_resolved
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_fetter_resolved'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'wraith'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_fetter_resolved')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('fetter_resolved')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # foot
+        # tourney_participant: foot
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_foot'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'tourney_participant'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_foot')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('foot')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # forging
+        # pod_crafter: forging
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_forging'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'pod_crafter'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_forging')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('forging')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # horse
+        # tourney_participant: horse
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_horse'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'tourney_participant'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_horse')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('horse')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # hunter
+        # lifestyle_hunter: hunter
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_hunter'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'lifestyle_hunter'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_hunter')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('hunter')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # marauder
+        # gallowsbait: marauder
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_marauder'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'gallowsbait'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_marauder')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('marauder')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # orun
+        # laibon_spirit: orun
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_orun'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'laibon_spirit'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_orun')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('orun')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # poacher
+        # gallowsbait: poacher
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_poacher'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'gallowsbait'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_poacher')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('poacher')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # spell_of_life
+        # eternal_rebirth_seeker: spell_of_life
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_spell_of_life'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'eternal_rebirth_seeker'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_spell_of_life')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('spell_of_life')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # tale_of_herald
+        # tales: tale_of_herald
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_tale_of_herald'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'tales'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_tale_of_herald')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('tale_of_herald')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # tale_of_marshal
+        # tales: tale_of_marshal
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_tale_of_marshal'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'tales'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_tale_of_marshal')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('tale_of_marshal')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # tale_of_sage
+        # tales: tale_of_sage
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_tale_of_sage'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'tales'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_tale_of_sage')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('tale_of_sage')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # tale_of_shadow
+        # tales: tale_of_shadow
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_tale_of_shadow'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'tales'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_tale_of_shadow')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('tale_of_shadow')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # tale_of_steward
+        # tales: tale_of_steward
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_tale_of_steward'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'tales'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_tale_of_steward')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('tale_of_steward')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # thief
+        # gallowsbait: thief
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_thief'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'gallowsbait'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_thief')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('thief')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # travel
+        # lifestyle_traveler: travel
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_travel'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'lifestyle_traveler'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_travel')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('travel')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # trickster
+        # gallowsbait: trickster
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_trickster'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'gallowsbait'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_trickster')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('trickster')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"
         }
 
-        # wit
+        # tourney_participant: wit
         DI_tracked_trait_marker_button = {
-            visible = "[EqualTo_string( TraitLevelTrack.GetName, Localize('trait_track_wit'))]"
+            visible = "[And(EqualTo_string(Trait.GetKey, 'tourney_participant'), EqualTo_string(TraitLevelTrack.GetName, Localize('trait_track_wit')))]"
             datacontext = "[TraitLevelTrack.GetEntryForXp( ComplexBarItem.GetValue )]"
             raw_text = "[TraitLevelTrackEntry.GetLevel]"
             onclick = "[GetScriptedGui('DI_add_trait_xp').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).AddScope('trait', Trait.MakeScope).AddScope('track', MakeScopeFlag('wit')).AddScope('xp', MakeScopeValue(TraitLevelTrackEntry.GetXpRequired)).End)]"

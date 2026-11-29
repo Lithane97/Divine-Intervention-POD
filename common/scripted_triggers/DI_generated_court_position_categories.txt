@@ -67,6 +67,7 @@ DI_court_position_category_empire = {
         scope:court_position_type = court_position_type:grand_preceptor_court_position
         scope:court_position_type = court_position_type:keeper_of_the_harem_court_position
         scope:court_position_type = court_position_type:minister_bureaucrat_court_position
+        scope:court_position_type = court_position_type:roman_censor_court_position
     }
 }
 

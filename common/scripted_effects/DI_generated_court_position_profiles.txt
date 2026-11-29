@@ -340,6 +340,28 @@ DI_apply_court_position_profile_effect = {
                 target = trait:diligent
             }
         }
+        court_position_type:bailiff_court_position = {
+            set_variable = {
+                name = DI_cs_intrigue
+                value = 16
+            }
+            set_variable = {
+                name = DI_cs_stewardship
+                value = 16
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:callous
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:deceitful
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:torturer
+            }
+        }
         court_position_type:bodyguard_court_position = {
             set_variable = {
                 name = DI_cs_prowess
@@ -1510,6 +1532,24 @@ DI_apply_court_position_profile_effect = {
             add_to_variable_list = {
                 name = DI_cs_trait_list
                 target = trait:shieldmaiden
+            }
+        }
+        court_position_type:fixer_court_position = {
+            set_variable = {
+                name = DI_cs_intrigue
+                value = 16
+            }
+            set_variable = {
+                name = DI_cs_prowess
+                value = 16
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:sadistic
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:torturer
             }
         }
         court_position_type:food_taster_court_position = {
@@ -2702,6 +2742,28 @@ DI_apply_court_position_profile_effect = {
                 target = trait:malkavian
             }
         }
+        court_position_type:market_agent_court_position = {
+            set_variable = {
+                name = DI_cs_diplomacy
+                value = 16
+            }
+            set_variable = {
+                name = DI_cs_stewardship
+                value = 16
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:administrator
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:diligent
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:honest
+            }
+        }
         court_position_type:master_assassin_court_position = {
             set_variable = {
                 name = DI_cs_intrigue
@@ -3252,6 +3314,24 @@ DI_apply_court_position_profile_effect = {
                 target = trait:pilgrim
             }
         }
+        court_position_type:partner_court_position = {
+            set_variable = {
+                name = DI_cs_stewardship
+                value = 16
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:administrator
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:organizer
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:overseer
+            }
+        }
         court_position_type:person_haggler_camp_officer = {
             set_variable = {
                 name = DI_cs_diplomacy
@@ -3492,6 +3572,48 @@ DI_apply_court_position_profile_effect = {
             add_to_variable_list = {
                 name = DI_cs_trait_list
                 target = trait:zealous
+            }
+        }
+        court_position_type:roman_censor_court_position = {
+            set_variable = {
+                name = DI_cs_diplomacy
+                value = 16
+            }
+            set_variable = {
+                name = DI_cs_intrigue
+                value = 16
+            }
+            set_variable = {
+                name = DI_cs_stewardship
+                value = 16
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:administrator
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:ambitious
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:diligent
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:gregarious
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:just
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:overseer
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:schemer
             }
         }
         court_position_type:royal_architect_court_position = {
@@ -4174,6 +4296,20 @@ DI_apply_court_position_profile_effect = {
                 target = trait:lustful
             }
         }
+        court_position_type:translator_court_position = {
+            set_variable = {
+                name = DI_cs_diplomacy
+                value = 16
+            }
+            set_variable = {
+                name = DI_cs_intrigue
+                value = 16
+            }
+            add_to_variable_list = {
+                name = DI_cs_trait_list
+                target = trait:erudite
+            }
+        }
         court_position_type:travel_leader_court_position = {
             set_variable = {
                 name = DI_cs_learning
@@ -4197,10 +4333,6 @@ DI_apply_court_position_profile_effect = {
             }
             add_to_variable_list = {
                 name = DI_cs_trait_list
-                target = trait:desert_warrior
-            }
-            add_to_variable_list = {
-                name = DI_cs_trait_list
                 target = trait:diligent
             }
             add_to_variable_list = {
@@ -4210,18 +4342,6 @@ DI_apply_court_position_profile_effect = {
             add_to_variable_list = {
                 name = DI_cs_trait_list
                 target = trait:eshu
-            }
-            add_to_variable_list = {
-                name = DI_cs_trait_list
-                target = trait:flexible_leader
-            }
-            add_to_variable_list = {
-                name = DI_cs_trait_list
-                target = trait:forest_fighter
-            }
-            add_to_variable_list = {
-                name = DI_cs_trait_list
-                target = trait:jungle_stalker
             }
             add_to_variable_list = {
                 name = DI_cs_trait_list
@@ -4241,19 +4361,7 @@ DI_apply_court_position_profile_effect = {
             }
             add_to_variable_list = {
                 name = DI_cs_trait_list
-                target = trait:open_terrain_expert
-            }
-            add_to_variable_list = {
-                name = DI_cs_trait_list
                 target = trait:paroseme
-            }
-            add_to_variable_list = {
-                name = DI_cs_trait_list
-                target = trait:rough_terrain_expert
-            }
-            add_to_variable_list = {
-                name = DI_cs_trait_list
-                target = trait:winter_soldier
             }
         }
         court_position_type:tremere_primogen_court_position = {
@@ -4744,7 +4852,10 @@ DI_apply_court_position_validity_effect = {
                             culture = culture:anglo_saxon
                             culture = culture:danish
                             culture = culture:english
+                            culture = culture:geatish
+                            culture = culture:icelandic
                             culture = culture:norse
+                            culture = culture:norse_gael
                             culture = culture:norwegian
                             culture = culture:old_saxon
                             culture = culture:scottish
@@ -4756,7 +4867,10 @@ DI_apply_court_position_validity_effect = {
                     1 = { set_culture = culture:anglo_saxon }
                     1 = { set_culture = culture:danish }
                     1 = { set_culture = culture:english }
+                    1 = { set_culture = culture:geatish }
+                    1 = { set_culture = culture:icelandic }
                     1 = { set_culture = culture:norse }
+                    1 = { set_culture = culture:norse_gael }
                     1 = { set_culture = culture:norwegian }
                     1 = { set_culture = culture:old_saxon }
                     1 = { set_culture = culture:scottish }
@@ -4927,6 +5041,11 @@ DI_apply_court_position_validity_effect = {
             }
         }
         court_position_type:assamite_primogen_court_position = {
+            remove_trait = spirit
+            remove_trait = torpor
+            remove_trait = wight
+        }
+        court_position_type:bailiff_court_position = {
             remove_trait = spirit
             remove_trait = torpor
             remove_trait = wight
@@ -5445,6 +5564,11 @@ DI_apply_court_position_validity_effect = {
                 }
             }
         }
+        court_position_type:fixer_court_position = {
+            remove_trait = spirit
+            remove_trait = torpor
+            remove_trait = wight
+        }
         court_position_type:food_taster_court_position = {
             remove_trait = spirit
             remove_trait = torpor
@@ -5914,6 +6038,11 @@ DI_apply_court_position_validity_effect = {
             remove_trait = torpor
             remove_trait = wight
         }
+        court_position_type:market_agent_court_position = {
+            remove_trait = spirit
+            remove_trait = torpor
+            remove_trait = wight
+        }
         court_position_type:master_assassin_court_position = {
             remove_trait = spirit
             remove_trait = torpor
@@ -6304,6 +6433,11 @@ DI_apply_court_position_validity_effect = {
                 }
             }
         }
+        court_position_type:partner_court_position = {
+            remove_trait = spirit
+            remove_trait = torpor
+            remove_trait = wight
+        }
         court_position_type:person_haggler_camp_officer = {
             remove_trait = spirit
             remove_trait = torpor
@@ -6422,6 +6556,11 @@ DI_apply_court_position_validity_effect = {
                     add_trait = kizoku
                 }
             }
+        }
+        court_position_type:roman_censor_court_position = {
+            remove_trait = spirit
+            remove_trait = torpor
+            remove_trait = wight
         }
         court_position_type:royal_architect_court_position = {
             remove_trait = spirit
@@ -6864,6 +7003,471 @@ DI_apply_court_position_validity_effect = {
             remove_trait = wraith
             remove_trait = zombu
         }
+        court_position_type:translator_court_position = {
+            remove_trait = spirit
+            remove_trait = torpor
+            remove_trait = wight
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_ainu
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_albanian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_ancestor_bastet
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_ancestor_mokole
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_ancestor_werewolf
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_ancient_arcadian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_ancient_egyptian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_ancient_greek
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_anglic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_arabic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_aramaic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_armenian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_arpitan
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_artisans_anthem
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_asli
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_austronesian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_autumn
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_ayneha
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_baltic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_basque
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_berber
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_brythonic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_burmese
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_carthaginian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_central_germanic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_chadic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_chamic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_chinese
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_conflicts_drum
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_coptic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_corrupting_voice
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_cushitic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_czech_slovak
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_domari
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_dutch
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_east_slavic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_egyptian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_enochian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_ethiopic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_finnic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_frankish
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_french
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_georgian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_ghemalish
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_goidelic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_greek
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_gur
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_harmonys_melody
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_high_german
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_hmongic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_hunnic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_iberian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_iranian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_israelite
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_italian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_japonic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_kaja
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_kannada
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_kashmiri
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_khitan
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_korean
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_kru
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_kwa
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_latin
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_lechitic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_magadhan
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_magyar
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_manding
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_marathi
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_mon_khmer
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_mongolic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_nivkh
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_norse
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_north_dravidian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_occitano_romance
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_oghur
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_omotic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_pahari
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_papuan
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_punic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_qiangic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_rajasthani
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_sabaki
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_sami
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_sardinian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_sauraseni
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_saxon
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_scythian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_seditions_lullaby
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_senegambian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_sinhalese
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_slavonic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_soninke
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_south_slavic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_spring
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_sudanic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_summer
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_tai
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_tainted_speech
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_tamil
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_telugu
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_tibetan
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_tocharian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_tubu
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_tungusic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_turkic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_ugro_permian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_vietnamese
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_volga_finnic
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_vrachada
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_wallachian
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_winter
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_wisdoms_hymn
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_wyrmspeak
+            }
+            if = {
+                limit = { num_of_known_languages < 2 }
+                learn_language = language_yoruba
+            }
+        }
         court_position_type:travel_leader_court_position = {
             remove_trait = spirit
             remove_trait = torpor
@@ -7089,6 +7693,16 @@ DI_apply_court_position_trait_xp_effect = {
             add_trait_xp = {
                 trait = lifestyle_traveler
                 value = 75
+            }
+        }
+        court_position_type:court_physician_court_position = {
+            add_trait_xp = {
+                trait = lifestyle_mystic
+                value = 100
+            }
+            add_trait_xp = {
+                trait = lifestyle_physician
+                value = 100
             }
         }
         court_position_type:dogcatcher_court_position = {
@@ -7512,6 +8126,44 @@ DI_apply_court_position_extended_validity_effect = {
             }
         }
         court_position_type:assamite_primogen_court_position = {
+            if = {
+                limit = { has_character_modifier = trapped_in_abyss_modifier }
+                remove_character_modifier = trapped_in_abyss_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_arcadia_modifier }
+                remove_character_modifier = trapped_in_arcadia_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_labyrinth_modifier }
+                remove_character_modifier = trapped_in_labyrinth_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_malfeas_modifier }
+                remove_character_modifier = trapped_in_malfeas_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_paradox_realm_modifier }
+                remove_character_modifier = trapped_in_paradox_realm_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_pattern_web_modifier }
+                remove_character_modifier = trapped_in_pattern_web_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_shadow_realm_modifier }
+                remove_character_modifier = trapped_in_shadow_realm_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_tempest_modifier }
+                remove_character_modifier = trapped_in_tempest_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_yomi_modifier }
+                remove_character_modifier = trapped_in_yomi_modifier
+            }
+        }
+        court_position_type:bailiff_court_position = {
             if = {
                 limit = { has_character_modifier = trapped_in_abyss_modifier }
                 remove_character_modifier = trapped_in_abyss_modifier
@@ -9078,6 +9730,44 @@ DI_apply_court_position_extended_validity_effect = {
                 remove_character_modifier = trapped_in_yomi_modifier
             }
         }
+        court_position_type:fixer_court_position = {
+            if = {
+                limit = { has_character_modifier = trapped_in_abyss_modifier }
+                remove_character_modifier = trapped_in_abyss_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_arcadia_modifier }
+                remove_character_modifier = trapped_in_arcadia_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_labyrinth_modifier }
+                remove_character_modifier = trapped_in_labyrinth_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_malfeas_modifier }
+                remove_character_modifier = trapped_in_malfeas_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_paradox_realm_modifier }
+                remove_character_modifier = trapped_in_paradox_realm_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_pattern_web_modifier }
+                remove_character_modifier = trapped_in_pattern_web_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_shadow_realm_modifier }
+                remove_character_modifier = trapped_in_shadow_realm_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_tempest_modifier }
+                remove_character_modifier = trapped_in_tempest_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_yomi_modifier }
+                remove_character_modifier = trapped_in_yomi_modifier
+            }
+        }
         court_position_type:food_taster_court_position = {
             if = {
                 limit = { has_character_modifier = trapped_in_abyss_modifier }
@@ -9218,6 +9908,10 @@ DI_apply_court_position_extended_validity_effect = {
                     1 = {
                         trigger = { scope:target = { NOT = { culture = culture:armenian } } }
                         set_culture = culture:armenian
+                    }
+                    1 = {
+                        trigger = { scope:target = { NOT = { culture = culture:arpitan } } }
+                        set_culture = culture:arpitan
                     }
                     1 = {
                         trigger = { scope:target = { NOT = { culture = culture:ashkenazi } } }
@@ -9488,6 +10182,10 @@ DI_apply_court_position_extended_validity_effect = {
                         set_culture = culture:gaw
                     }
                     1 = {
+                        trigger = { scope:target = { NOT = { culture = culture:geatish } } }
+                        set_culture = culture:geatish
+                    }
+                    1 = {
                         trigger = { scope:target = { NOT = { culture = culture:georgian } } }
                         set_culture = culture:georgian
                     }
@@ -9568,6 +10266,10 @@ DI_apply_court_position_extended_validity_effect = {
                         set_culture = culture:hunnic
                     }
                     1 = {
+                        trigger = { scope:target = { NOT = { culture = culture:icelandic } } }
+                        set_culture = culture:icelandic
+                    }
+                    1 = {
                         trigger = { scope:target = { NOT = { culture = culture:igbo } } }
                         set_culture = culture:igbo
                     }
@@ -9586,6 +10288,10 @@ DI_apply_court_position_extended_validity_effect = {
                     1 = {
                         trigger = { scope:target = { NOT = { culture = culture:italian } } }
                         set_culture = culture:italian
+                    }
+                    1 = {
+                        trigger = { scope:target = { NOT = { culture = culture:italo_norman } } }
+                        set_culture = culture:italo_norman
                     }
                     1 = {
                         trigger = { scope:target = { NOT = { culture = culture:japanese } } }
@@ -9744,6 +10450,10 @@ DI_apply_court_position_extended_validity_effect = {
                         set_culture = culture:malvi
                     }
                     1 = {
+                        trigger = { scope:target = { NOT = { culture = culture:mandaean } } }
+                        set_culture = culture:mandaean
+                    }
+                    1 = {
                         trigger = { scope:target = { NOT = { culture = culture:marathi } } }
                         set_culture = culture:marathi
                     }
@@ -9796,6 +10506,10 @@ DI_apply_court_position_extended_validity_effect = {
                         set_culture = culture:muroma
                     }
                     1 = {
+                        trigger = { scope:target = { NOT = { culture = culture:mustaarabi } } }
+                        set_culture = culture:mustaarabi
+                    }
+                    1 = {
                         trigger = { scope:target = { NOT = { culture = culture:mycenean } } }
                         set_culture = culture:mycenean
                     }
@@ -9824,8 +10538,16 @@ DI_apply_court_position_extended_validity_effect = {
                         set_culture = culture:norse
                     }
                     1 = {
+                        trigger = { scope:target = { NOT = { culture = culture:norse_gael } } }
+                        set_culture = culture:norse_gael
+                    }
+                    1 = {
                         trigger = { scope:target = { NOT = { culture = culture:norwegian } } }
                         set_culture = culture:norwegian
+                    }
+                    1 = {
+                        trigger = { scope:target = { NOT = { culture = culture:novgorodian } } }
+                        set_culture = culture:novgorodian
                     }
                     1 = {
                         trigger = { scope:target = { NOT = { culture = culture:nubian } } }
@@ -9858,6 +10580,10 @@ DI_apply_court_position_extended_validity_effect = {
                     1 = {
                         trigger = { scope:target = { NOT = { culture = culture:papuan } } }
                         set_culture = culture:papuan
+                    }
+                    1 = {
+                        trigger = { scope:target = { NOT = { culture = culture:parsi } } }
+                        set_culture = culture:parsi
                     }
                     1 = {
                         trigger = { scope:target = { NOT = { culture = culture:pecheneg } } }
@@ -9916,6 +10642,10 @@ DI_apply_court_position_extended_validity_effect = {
                         set_culture = culture:rajput
                     }
                     1 = {
+                        trigger = { scope:target = { NOT = { culture = culture:remenkimi } } }
+                        set_culture = culture:remenkimi
+                    }
+                    1 = {
                         trigger = { scope:target = { NOT = { culture = culture:roman } } }
                         set_culture = culture:roman
                     }
@@ -9966,6 +10696,10 @@ DI_apply_court_position_extended_validity_effect = {
                     1 = {
                         trigger = { scope:target = { NOT = { culture = culture:sephardi } } }
                         set_culture = culture:sephardi
+                    }
+                    1 = {
+                        trigger = { scope:target = { NOT = { culture = culture:serbi } } }
+                        set_culture = culture:serbi
                     }
                     1 = {
                         trigger = { scope:target = { NOT = { culture = culture:serbian } } }
@@ -11884,7 +12618,93 @@ DI_apply_court_position_extended_validity_effect = {
                 remove_character_modifier = trapped_in_yomi_modifier
             }
         }
+        court_position_type:market_agent_court_position = {
+            if = {
+                limit = { has_character_modifier = trapped_in_abyss_modifier }
+                remove_character_modifier = trapped_in_abyss_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_arcadia_modifier }
+                remove_character_modifier = trapped_in_arcadia_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_labyrinth_modifier }
+                remove_character_modifier = trapped_in_labyrinth_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_malfeas_modifier }
+                remove_character_modifier = trapped_in_malfeas_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_paradox_realm_modifier }
+                remove_character_modifier = trapped_in_paradox_realm_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_pattern_web_modifier }
+                remove_character_modifier = trapped_in_pattern_web_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_shadow_realm_modifier }
+                remove_character_modifier = trapped_in_shadow_realm_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_tempest_modifier }
+                remove_character_modifier = trapped_in_tempest_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_yomi_modifier }
+                remove_character_modifier = trapped_in_yomi_modifier
+            }
+        }
         court_position_type:master_assassin_court_position = {
+            if = {
+                limit = {
+                    NOT = {
+                        rite = {
+                            rite_has_parameter = master_assassin_court_position_unlocked
+                            NOR = {
+                                rite_has_tenet = tenet_pacifism
+                                rite_has_tenet = tenet_dharmic_pacifism
+                            }
+                        }
+                    }
+                }
+                clear_saved_scope = DI_court_position_required_rite
+                random_available_rite = {
+                    same_faith = yes
+                    limit = {
+                        rite_has_parameter = master_assassin_court_position_unlocked
+                        NOR = {
+                            rite_has_tenet = tenet_pacifism
+                            rite_has_tenet = tenet_dharmic_pacifism
+                        }
+                    }
+                    save_scope_as = DI_court_position_required_rite
+                }
+                if = {
+                    limit = { NOT = { exists = scope:DI_court_position_required_rite } }
+                    random_available_rite = {
+                        same_faith = no
+                        limit = {
+                            rite_has_parameter = master_assassin_court_position_unlocked
+                            NOR = {
+                                rite_has_tenet = tenet_pacifism
+                                rite_has_tenet = tenet_dharmic_pacifism
+                            }
+                        }
+                        save_scope_as = DI_court_position_required_rite
+                    }
+                }
+                if = {
+                    limit = { exists = scope:DI_court_position_required_rite }
+                    if = {
+                        limit = { NOT = { faith = scope:DI_court_position_required_rite.rite_faith } }
+                        set_character_faith = scope:DI_court_position_required_rite.rite_faith
+                    }
+                    set_character_rite = scope:DI_court_position_required_rite
+                }
+                clear_saved_scope = DI_court_position_required_rite
+            }
             if = {
                 limit = { has_character_modifier = trapped_in_abyss_modifier }
                 remove_character_modifier = trapped_in_abyss_modifier
@@ -12720,6 +13540,51 @@ DI_apply_court_position_extended_validity_effect = {
                 remove_character_modifier = trapped_in_yomi_modifier
             }
         }
+        court_position_type:partner_court_position = {
+            if = {
+                limit = { has_character_modifier = trapped_in_abyss_modifier }
+                remove_character_modifier = trapped_in_abyss_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_arcadia_modifier }
+                remove_character_modifier = trapped_in_arcadia_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_labyrinth_modifier }
+                remove_character_modifier = trapped_in_labyrinth_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_malfeas_modifier }
+                remove_character_modifier = trapped_in_malfeas_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_paradox_realm_modifier }
+                remove_character_modifier = trapped_in_paradox_realm_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_pattern_web_modifier }
+                remove_character_modifier = trapped_in_pattern_web_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_shadow_realm_modifier }
+                remove_character_modifier = trapped_in_shadow_realm_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_tempest_modifier }
+                remove_character_modifier = trapped_in_tempest_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_yomi_modifier }
+                remove_character_modifier = trapped_in_yomi_modifier
+            }
+            if = {
+                limit = {
+                    AND = {
+                        exists = assigned_trade_route
+                    }
+                }
+            }
+        }
         court_position_type:person_haggler_camp_officer = {
             if = {
                 limit = { has_character_modifier = trapped_in_abyss_modifier }
@@ -12987,6 +13852,44 @@ DI_apply_court_position_extended_validity_effect = {
             }
         }
         court_position_type:ravnos_primogen_court_position = {
+            if = {
+                limit = { has_character_modifier = trapped_in_abyss_modifier }
+                remove_character_modifier = trapped_in_abyss_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_arcadia_modifier }
+                remove_character_modifier = trapped_in_arcadia_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_labyrinth_modifier }
+                remove_character_modifier = trapped_in_labyrinth_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_malfeas_modifier }
+                remove_character_modifier = trapped_in_malfeas_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_paradox_realm_modifier }
+                remove_character_modifier = trapped_in_paradox_realm_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_pattern_web_modifier }
+                remove_character_modifier = trapped_in_pattern_web_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_shadow_realm_modifier }
+                remove_character_modifier = trapped_in_shadow_realm_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_tempest_modifier }
+                remove_character_modifier = trapped_in_tempest_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_yomi_modifier }
+                remove_character_modifier = trapped_in_yomi_modifier
+            }
+        }
+        court_position_type:roman_censor_court_position = {
             if = {
                 limit = { has_character_modifier = trapped_in_abyss_modifier }
                 remove_character_modifier = trapped_in_abyss_modifier
@@ -13518,6 +14421,44 @@ DI_apply_court_position_extended_validity_effect = {
                 remove_character_modifier = trapped_in_yomi_modifier
             }
         }
+        court_position_type:translator_court_position = {
+            if = {
+                limit = { has_character_modifier = trapped_in_abyss_modifier }
+                remove_character_modifier = trapped_in_abyss_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_arcadia_modifier }
+                remove_character_modifier = trapped_in_arcadia_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_labyrinth_modifier }
+                remove_character_modifier = trapped_in_labyrinth_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_malfeas_modifier }
+                remove_character_modifier = trapped_in_malfeas_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_paradox_realm_modifier }
+                remove_character_modifier = trapped_in_paradox_realm_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_pattern_web_modifier }
+                remove_character_modifier = trapped_in_pattern_web_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_shadow_realm_modifier }
+                remove_character_modifier = trapped_in_shadow_realm_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_tempest_modifier }
+                remove_character_modifier = trapped_in_tempest_modifier
+            }
+            if = {
+                limit = { has_character_modifier = trapped_in_yomi_modifier }
+                remove_character_modifier = trapped_in_yomi_modifier
+            }
+        }
         court_position_type:travel_leader_court_position = {
             if = {
                 limit = { has_character_modifier = trapped_in_abyss_modifier }
@@ -13558,7 +14499,7 @@ DI_apply_court_position_extended_validity_effect = {
             if = {
                 limit = {
                     AND = {
-                        bannable_serving_diarch_trigger = yes
+                        exists = assigned_trade_route
                     }
                 }
             }
