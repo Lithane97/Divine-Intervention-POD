@@ -29,6 +29,10 @@ DI_cd_apply_pillars_effect = {
         set_culture_pillar = ethos_communal
     }
     if = {
+        limit = { scope:DI_cd_owner = { var:DI_cd_heritage = culture_pillar:heritage_POD_placeholder } }
+        set_culture_pillar = heritage_POD_placeholder
+    }
+    if = {
         limit = { scope:DI_cd_owner = { var:DI_cd_heritage = culture_pillar:heritage_enochian } }
         set_culture_pillar = heritage_enochian
     }

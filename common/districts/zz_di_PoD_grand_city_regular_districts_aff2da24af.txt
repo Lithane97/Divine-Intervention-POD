@@ -69,7 +69,7 @@ POD_st_peters_city_district = {
         trigger_if = {
             limit = { NOT = { has_variable = DI_tm_building_edit_active } }
             AND = {
-		POD_building_requirement_roma_aeterna = yes
+		POD_building_requirement_st_peters_city = yes
 	
             }
         }
@@ -79,7 +79,7 @@ POD_st_peters_city_district = {
         trigger_if = {
             limit = { NOT = { has_variable = DI_tm_building_edit_active } }
             AND = {
-		POD_building_requirement_roma_aeterna = yes
+		POD_building_requirement_st_peters_city = yes
 	
             }
         }
@@ -110,7 +110,7 @@ POD_eternal_rome_district = {
         trigger_if = {
             limit = { NOT = { has_variable = DI_tm_building_edit_active } }
             AND = {
-		POD_building_requirement_roma_aeterna = yes
+		POD_building_requirement_eternal_rome = yes
 	
             }
         }
@@ -120,7 +120,7 @@ POD_eternal_rome_district = {
         trigger_if = {
             limit = { NOT = { has_variable = DI_tm_building_edit_active } }
             AND = {
-		POD_building_requirement_roma_aeterna = yes
+		POD_building_requirement_eternal_rome = yes
 	
             }
         }

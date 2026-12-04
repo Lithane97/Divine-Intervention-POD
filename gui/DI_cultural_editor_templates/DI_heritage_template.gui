@@ -6,10 +6,27 @@ template DI_heritage_template
 {
     vbox = {
         margin_top = 5
-        spacing = 15
+        spacing = 5
 
         ### HERITAGE START ###
         ####################
+
+        # POD_placeholder
+        DI_widget_martial_pillar_item = {
+            blockoverride "datacontext"
+            {
+                datacontext = "[GetCulturePillar('heritage_POD_placeholder')]"
+                datacontext = "[GetPlayer.GetCulture]"
+            }
+
+            blockoverride "onclick"
+            {
+                onclick = "[GetScriptedGui('DI_heritage_POD_placeholder_sgui').Execute(GuiScope.SetRoot(GetPlayer.MakeScope).End)]"
+            }
+
+            blockoverride "highlight" {}
+            blockoverride "icon" {}
+        }
 
         # enochian
         DI_widget_martial_pillar_item = {

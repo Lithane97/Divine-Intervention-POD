@@ -139,6 +139,19 @@ DI_ethos_communal_sgui = {
 
 ### heritage ###
 ################
+### POD_placeholder ###
+DI_heritage_POD_placeholder_sgui = {
+    scope = character # Player Character
+
+    effect = {
+        save_scope_as = player_character
+
+        var:DI_innovation_selected_culture = {
+            set_culture_pillar = heritage_POD_placeholder
+        }
+    }
+}
+
 ### enochian ###
 DI_heritage_enochian_sgui = {
     scope = character # Player Character
@@ -2473,6 +2486,7 @@ DI_cd_pillar_catalogue_init_sgui = {
         add_to_global_variable_list = { name = DI_cd_pillars_ethos target = culture_pillar:ethos_egalitarian }
         add_to_global_variable_list = { name = DI_cd_pillars_ethos target = culture_pillar:ethos_communal }
         if = { limit = { has_global_variable_list = DI_cd_pillars_heritage } clear_global_variable_list = DI_cd_pillars_heritage }
+        add_to_global_variable_list = { name = DI_cd_pillars_heritage target = culture_pillar:heritage_POD_placeholder }
         add_to_global_variable_list = { name = DI_cd_pillars_heritage target = culture_pillar:heritage_enochian }
         add_to_global_variable_list = { name = DI_cd_pillars_heritage target = culture_pillar:heritage_punic }
         add_to_global_variable_list = { name = DI_cd_pillars_heritage target = culture_pillar:heritage_coptic }

@@ -8,7 +8,12 @@ DI_dm_add_candidate_effect = {
         save_scope_as = DI_dm_candidate
         scope:DI_dm_player = {
             if = {
-                limit = { NOT = { is_target_in_variable_list = { name = DI_dm_candidates target = scope:DI_dm_candidate } } }
+                limit = {
+                    NOR = {
+                        is_target_in_variable_list = { name = DI_dm_candidates target = scope:DI_dm_candidate }
+                        is_target_in_variable_list = { name = DI_dm_unpinned target = scope:DI_dm_candidate }
+                    }
+                }
                 add_to_variable_list = { name = DI_dm_candidates target = scope:DI_dm_candidate }
             }
         }
@@ -68,6 +73,7 @@ DI_dm_refresh_effect = {
     clear_variable_list = DI_dm_retained
     DI_dm_ensure_filter_effect = yes
     DI_dm_update_shown_effect = yes
+    DI_tm_rebuild_domicile_roster_effect = yes
     DI_dm_recount_effect = yes
 }
 
@@ -6083,6 +6089,17 @@ DI_dm_add_merchant_company_pilgrims_stalls_01_effect = {
         add_domicile_building = merchant_company_pilgrims_stalls_01
         if = {
             limit = { has_domicile_building = merchant_company_pilgrims_stalls_01 }
+            scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+        }
+    }
+}
+
+DI_dm_add_merchant_company_plaza_registry_01_effect = {
+    if = {
+        limit = { DI_dm_can_add_merchant_company_plaza_registry_01 = yes }
+        add_domicile_building = merchant_company_plaza_registry_01
+        if = {
+            limit = { has_domicile_building = merchant_company_plaza_registry_01 }
             scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
         }
     }
@@ -16305,6 +16322,21 @@ DI_dm_add_merchant_company_pilgrims_stalls_02_effect = {
             add_domicile_building = merchant_company_pilgrims_stalls_02
             if = {
                 limit = { has_domicile_building = merchant_company_pilgrims_stalls_02 }
+                scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+            }
+        }
+    }
+}
+
+DI_dm_add_merchant_company_plaza_registry_02_effect = {
+    if = {
+        limit = { DI_dm_can_add_merchant_company_plaza_registry_02 = yes }
+        DI_dm_add_merchant_company_plaza_registry_01_effect = yes
+        if = {
+            limit = { has_domicile_building = merchant_company_plaza_registry_01 }
+            add_domicile_building = merchant_company_plaza_registry_02
+            if = {
+                limit = { has_domicile_building = merchant_company_plaza_registry_02 }
                 scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
             }
         }
@@ -26706,6 +26738,21 @@ DI_dm_add_merchant_company_pilgrims_stalls_03_effect = {
     }
 }
 
+DI_dm_add_merchant_company_plaza_registry_03_effect = {
+    if = {
+        limit = { DI_dm_can_add_merchant_company_plaza_registry_03 = yes }
+        DI_dm_add_merchant_company_plaza_registry_02_effect = yes
+        if = {
+            limit = { has_domicile_building = merchant_company_plaza_registry_02 }
+            add_domicile_building = merchant_company_plaza_registry_03
+            if = {
+                limit = { has_domicile_building = merchant_company_plaza_registry_03 }
+                scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+            }
+        }
+    }
+}
+
 DI_dm_add_merchant_company_porcelain_traders_03_effect = {
     if = {
         limit = { DI_dm_can_add_merchant_company_porcelain_traders_03 = yes }
@@ -37086,6 +37133,21 @@ DI_dm_add_merchant_company_pilgrims_stalls_04_effect = {
     }
 }
 
+DI_dm_add_merchant_company_plaza_registry_04_effect = {
+    if = {
+        limit = { DI_dm_can_add_merchant_company_plaza_registry_04 = yes }
+        DI_dm_add_merchant_company_plaza_registry_03_effect = yes
+        if = {
+            limit = { has_domicile_building = merchant_company_plaza_registry_03 }
+            add_domicile_building = merchant_company_plaza_registry_04
+            if = {
+                limit = { has_domicile_building = merchant_company_plaza_registry_04 }
+                scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+            }
+        }
+    }
+}
+
 DI_dm_add_merchant_company_porcelain_traders_04_effect = {
     if = {
         limit = { DI_dm_can_add_merchant_company_porcelain_traders_04 = yes }
@@ -45501,6 +45563,21 @@ DI_dm_add_merchant_company_pilgrims_stalls_05_effect = {
     }
 }
 
+DI_dm_add_merchant_company_plaza_registry_05_effect = {
+    if = {
+        limit = { DI_dm_can_add_merchant_company_plaza_registry_05 = yes }
+        DI_dm_add_merchant_company_plaza_registry_04_effect = yes
+        if = {
+            limit = { has_domicile_building = merchant_company_plaza_registry_04 }
+            add_domicile_building = merchant_company_plaza_registry_05
+            if = {
+                limit = { has_domicile_building = merchant_company_plaza_registry_05 }
+                scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+            }
+        }
+    }
+}
+
 DI_dm_add_merchant_company_porcelain_traders_05_effect = {
     if = {
         limit = { DI_dm_can_add_merchant_company_porcelain_traders_05 = yes }
@@ -53496,6 +53573,21 @@ DI_dm_add_merchant_company_pilgrims_stalls_06_effect = {
     }
 }
 
+DI_dm_add_merchant_company_plaza_registry_06_effect = {
+    if = {
+        limit = { DI_dm_can_add_merchant_company_plaza_registry_06 = yes }
+        DI_dm_add_merchant_company_plaza_registry_05_effect = yes
+        if = {
+            limit = { has_domicile_building = merchant_company_plaza_registry_05 }
+            add_domicile_building = merchant_company_plaza_registry_06
+            if = {
+                limit = { has_domicile_building = merchant_company_plaza_registry_06 }
+                scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+            }
+        }
+    }
+}
+
 DI_dm_add_merchant_company_porcelain_traders_06_effect = {
     if = {
         limit = { DI_dm_can_add_merchant_company_porcelain_traders_06 = yes }
@@ -58338,6 +58430,10 @@ DI_dm_upgrade_existing_effect = {
         DI_dm_add_merchant_company_pilgrims_stalls_02_effect = yes
     }
     if = {
+        limit = { has_domicile_building = merchant_company_plaza_registry_01 }
+        DI_dm_add_merchant_company_plaza_registry_02_effect = yes
+    }
+    if = {
         limit = { has_domicile_building = merchant_company_porcelain_traders_01 }
         DI_dm_add_merchant_company_porcelain_traders_02_effect = yes
     }
@@ -60868,6 +60964,10 @@ DI_dm_upgrade_existing_effect = {
     if = {
         limit = { has_domicile_building = merchant_company_pilgrims_stalls_02 }
         DI_dm_add_merchant_company_pilgrims_stalls_03_effect = yes
+    }
+    if = {
+        limit = { has_domicile_building = merchant_company_plaza_registry_02 }
+        DI_dm_add_merchant_company_plaza_registry_03_effect = yes
     }
     if = {
         limit = { has_domicile_building = merchant_company_porcelain_traders_02 }
@@ -63462,6 +63562,10 @@ DI_dm_upgrade_existing_effect = {
         DI_dm_add_merchant_company_pilgrims_stalls_04_effect = yes
     }
     if = {
+        limit = { has_domicile_building = merchant_company_plaza_registry_03 }
+        DI_dm_add_merchant_company_plaza_registry_04_effect = yes
+    }
+    if = {
         limit = { has_domicile_building = merchant_company_porcelain_traders_03 }
         DI_dm_add_merchant_company_porcelain_traders_04_effect = yes
     }
@@ -65576,6 +65680,10 @@ DI_dm_upgrade_existing_effect = {
     if = {
         limit = { has_domicile_building = merchant_company_pilgrims_stalls_04 }
         DI_dm_add_merchant_company_pilgrims_stalls_05_effect = yes
+    }
+    if = {
+        limit = { has_domicile_building = merchant_company_plaza_registry_04 }
+        DI_dm_add_merchant_company_plaza_registry_05_effect = yes
     }
     if = {
         limit = { has_domicile_building = merchant_company_porcelain_traders_04 }
@@ -67708,6 +67816,10 @@ DI_dm_upgrade_existing_effect = {
     if = {
         limit = { has_domicile_building = merchant_company_pilgrims_stalls_05 }
         DI_dm_add_merchant_company_pilgrims_stalls_06_effect = yes
+    }
+    if = {
+        limit = { has_domicile_building = merchant_company_plaza_registry_05 }
+        DI_dm_add_merchant_company_plaza_registry_06_effect = yes
     }
     if = {
         limit = { has_domicile_building = merchant_company_porcelain_traders_05 }
@@ -160535,6 +160647,12 @@ DI_dm_remove_merchant_company_building_civic_01_effect = {
         DI_dm_remove_merchant_company_pilgrims_stalls_03_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_02_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_01_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_06_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_05_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_04_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_03_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_02_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_01_effect = yes
         DI_dm_remove_merchant_company_porters_guild_06_effect = yes
         DI_dm_remove_merchant_company_porters_guild_05_effect = yes
         DI_dm_remove_merchant_company_porters_guild_04_effect = yes
@@ -160739,6 +160857,12 @@ DI_dm_remove_merchant_company_building_civic_02_effect = {
         DI_dm_remove_merchant_company_pilgrims_stalls_03_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_02_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_01_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_06_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_05_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_04_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_03_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_02_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_01_effect = yes
         DI_dm_remove_merchant_company_porters_guild_06_effect = yes
         DI_dm_remove_merchant_company_porters_guild_05_effect = yes
         DI_dm_remove_merchant_company_porters_guild_04_effect = yes
@@ -160943,6 +161067,12 @@ DI_dm_remove_merchant_company_building_civic_03_effect = {
         DI_dm_remove_merchant_company_pilgrims_stalls_03_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_02_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_01_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_06_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_05_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_04_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_03_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_02_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_01_effect = yes
         DI_dm_remove_merchant_company_porters_guild_06_effect = yes
         DI_dm_remove_merchant_company_porters_guild_05_effect = yes
         DI_dm_remove_merchant_company_porters_guild_04_effect = yes
@@ -161159,6 +161289,12 @@ DI_dm_remove_merchant_company_building_civic_04_effect = {
         DI_dm_remove_merchant_company_pilgrims_stalls_03_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_02_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_01_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_06_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_05_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_04_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_03_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_02_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_01_effect = yes
         DI_dm_remove_merchant_company_porters_guild_06_effect = yes
         DI_dm_remove_merchant_company_porters_guild_05_effect = yes
         DI_dm_remove_merchant_company_porters_guild_04_effect = yes
@@ -161363,6 +161499,12 @@ DI_dm_remove_merchant_company_building_civic_05_knights_effect = {
         DI_dm_remove_merchant_company_pilgrims_stalls_03_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_02_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_01_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_06_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_05_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_04_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_03_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_02_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_01_effect = yes
         DI_dm_remove_merchant_company_porters_guild_06_effect = yes
         DI_dm_remove_merchant_company_porters_guild_05_effect = yes
         DI_dm_remove_merchant_company_porters_guild_04_effect = yes
@@ -161567,6 +161709,12 @@ DI_dm_remove_merchant_company_building_civic_05_stress_effect = {
         DI_dm_remove_merchant_company_pilgrims_stalls_03_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_02_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_01_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_06_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_05_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_04_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_03_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_02_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_01_effect = yes
         DI_dm_remove_merchant_company_porters_guild_06_effect = yes
         DI_dm_remove_merchant_company_porters_guild_05_effect = yes
         DI_dm_remove_merchant_company_porters_guild_04_effect = yes
@@ -161759,6 +161907,12 @@ DI_dm_remove_merchant_company_building_civic_06_knights_effect = {
         DI_dm_remove_merchant_company_pilgrims_stalls_03_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_02_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_01_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_06_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_05_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_04_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_03_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_02_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_01_effect = yes
         DI_dm_remove_merchant_company_porters_guild_06_effect = yes
         DI_dm_remove_merchant_company_porters_guild_05_effect = yes
         DI_dm_remove_merchant_company_porters_guild_04_effect = yes
@@ -161951,6 +162105,12 @@ DI_dm_remove_merchant_company_building_civic_06_stress_effect = {
         DI_dm_remove_merchant_company_pilgrims_stalls_03_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_02_effect = yes
         DI_dm_remove_merchant_company_pilgrims_stalls_01_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_06_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_05_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_04_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_03_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_02_effect = yes
+        DI_dm_remove_merchant_company_plaza_registry_01_effect = yes
         DI_dm_remove_merchant_company_porters_guild_06_effect = yes
         DI_dm_remove_merchant_company_porters_guild_05_effect = yes
         DI_dm_remove_merchant_company_porters_guild_04_effect = yes
@@ -195098,6 +195258,264 @@ DI_dm_remove_merchant_company_pilgrims_stalls_06_effect = {
         remove_domicile_building_no_refund = merchant_company_pilgrims_stalls_06
         if = {
             limit = { NOT = { has_domicile_building = merchant_company_pilgrims_stalls_06 } }
+            scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+        }
+    }
+}
+
+DI_dm_lower_to_merchant_company_plaza_registry_01_effect = {
+    if = {
+        limit = { has_domicile_building_or_higher = merchant_company_plaza_registry_02 }
+        DI_dm_lower_to_merchant_company_plaza_registry_02_effect = yes
+        if = {
+            limit = { has_domicile_building = merchant_company_plaza_registry_02 }
+            lower_domicile_building_no_refund = merchant_company_plaza_registry_02
+            if = {
+                limit = { has_domicile_building = merchant_company_plaza_registry_01 }
+                scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+            }
+        }
+    }
+}
+
+DI_dm_set_merchant_company_plaza_registry_01_effect = {
+    if = {
+        limit = {
+            exists = owner
+            owner = { is_alive = yes }
+            has_ongoing_domicile_construction = no
+            OR = { is_domicile_type = merchant_company }
+        }
+        DI_dm_lower_to_merchant_company_plaza_registry_01_effect = yes
+        DI_dm_add_merchant_company_plaza_registry_01_effect = yes
+    }
+}
+
+DI_dm_remove_merchant_company_plaza_registry_01_effect = {
+    if = {
+        limit = {
+            exists = owner
+            owner = { is_alive = yes }
+            has_ongoing_domicile_construction = no
+            OR = { is_domicile_type = merchant_company }
+            has_domicile_building = merchant_company_plaza_registry_01
+        }
+        remove_domicile_building_no_refund = merchant_company_plaza_registry_01
+        if = {
+            limit = { NOT = { has_domicile_building = merchant_company_plaza_registry_01 } }
+            scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+        }
+    }
+}
+
+DI_dm_lower_to_merchant_company_plaza_registry_02_effect = {
+    if = {
+        limit = { has_domicile_building_or_higher = merchant_company_plaza_registry_03 }
+        DI_dm_lower_to_merchant_company_plaza_registry_03_effect = yes
+        if = {
+            limit = { has_domicile_building = merchant_company_plaza_registry_03 }
+            lower_domicile_building_no_refund = merchant_company_plaza_registry_03
+            if = {
+                limit = { has_domicile_building = merchant_company_plaza_registry_02 }
+                scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+            }
+        }
+    }
+}
+
+DI_dm_set_merchant_company_plaza_registry_02_effect = {
+    if = {
+        limit = {
+            exists = owner
+            owner = { is_alive = yes }
+            has_ongoing_domicile_construction = no
+            OR = { is_domicile_type = merchant_company }
+        }
+        DI_dm_lower_to_merchant_company_plaza_registry_02_effect = yes
+        DI_dm_add_merchant_company_plaza_registry_02_effect = yes
+    }
+}
+
+DI_dm_remove_merchant_company_plaza_registry_02_effect = {
+    if = {
+        limit = {
+            exists = owner
+            owner = { is_alive = yes }
+            has_ongoing_domicile_construction = no
+            OR = { is_domicile_type = merchant_company }
+            has_domicile_building = merchant_company_plaza_registry_02
+        }
+        remove_domicile_building_no_refund = merchant_company_plaza_registry_02
+        if = {
+            limit = { NOT = { has_domicile_building = merchant_company_plaza_registry_02 } }
+            scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+        }
+    }
+}
+
+DI_dm_lower_to_merchant_company_plaza_registry_03_effect = {
+    if = {
+        limit = { has_domicile_building_or_higher = merchant_company_plaza_registry_04 }
+        DI_dm_lower_to_merchant_company_plaza_registry_04_effect = yes
+        if = {
+            limit = { has_domicile_building = merchant_company_plaza_registry_04 }
+            lower_domicile_building_no_refund = merchant_company_plaza_registry_04
+            if = {
+                limit = { has_domicile_building = merchant_company_plaza_registry_03 }
+                scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+            }
+        }
+    }
+}
+
+DI_dm_set_merchant_company_plaza_registry_03_effect = {
+    if = {
+        limit = {
+            exists = owner
+            owner = { is_alive = yes }
+            has_ongoing_domicile_construction = no
+            OR = { is_domicile_type = merchant_company }
+        }
+        DI_dm_lower_to_merchant_company_plaza_registry_03_effect = yes
+        DI_dm_add_merchant_company_plaza_registry_03_effect = yes
+    }
+}
+
+DI_dm_remove_merchant_company_plaza_registry_03_effect = {
+    if = {
+        limit = {
+            exists = owner
+            owner = { is_alive = yes }
+            has_ongoing_domicile_construction = no
+            OR = { is_domicile_type = merchant_company }
+            has_domicile_building = merchant_company_plaza_registry_03
+        }
+        remove_domicile_building_no_refund = merchant_company_plaza_registry_03
+        if = {
+            limit = { NOT = { has_domicile_building = merchant_company_plaza_registry_03 } }
+            scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+        }
+    }
+}
+
+DI_dm_lower_to_merchant_company_plaza_registry_04_effect = {
+    if = {
+        limit = { has_domicile_building_or_higher = merchant_company_plaza_registry_05 }
+        DI_dm_lower_to_merchant_company_plaza_registry_05_effect = yes
+        if = {
+            limit = { has_domicile_building = merchant_company_plaza_registry_05 }
+            lower_domicile_building_no_refund = merchant_company_plaza_registry_05
+            if = {
+                limit = { has_domicile_building = merchant_company_plaza_registry_04 }
+                scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+            }
+        }
+    }
+}
+
+DI_dm_set_merchant_company_plaza_registry_04_effect = {
+    if = {
+        limit = {
+            exists = owner
+            owner = { is_alive = yes }
+            has_ongoing_domicile_construction = no
+            OR = { is_domicile_type = merchant_company }
+        }
+        DI_dm_lower_to_merchant_company_plaza_registry_04_effect = yes
+        DI_dm_add_merchant_company_plaza_registry_04_effect = yes
+    }
+}
+
+DI_dm_remove_merchant_company_plaza_registry_04_effect = {
+    if = {
+        limit = {
+            exists = owner
+            owner = { is_alive = yes }
+            has_ongoing_domicile_construction = no
+            OR = { is_domicile_type = merchant_company }
+            has_domicile_building = merchant_company_plaza_registry_04
+        }
+        remove_domicile_building_no_refund = merchant_company_plaza_registry_04
+        if = {
+            limit = { NOT = { has_domicile_building = merchant_company_plaza_registry_04 } }
+            scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+        }
+    }
+}
+
+DI_dm_lower_to_merchant_company_plaza_registry_05_effect = {
+    if = {
+        limit = { has_domicile_building_or_higher = merchant_company_plaza_registry_06 }
+        DI_dm_lower_to_merchant_company_plaza_registry_06_effect = yes
+        if = {
+            limit = { has_domicile_building = merchant_company_plaza_registry_06 }
+            lower_domicile_building_no_refund = merchant_company_plaza_registry_06
+            if = {
+                limit = { has_domicile_building = merchant_company_plaza_registry_05 }
+                scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+            }
+        }
+    }
+}
+
+DI_dm_set_merchant_company_plaza_registry_05_effect = {
+    if = {
+        limit = {
+            exists = owner
+            owner = { is_alive = yes }
+            has_ongoing_domicile_construction = no
+            OR = { is_domicile_type = merchant_company }
+        }
+        DI_dm_lower_to_merchant_company_plaza_registry_05_effect = yes
+        DI_dm_add_merchant_company_plaza_registry_05_effect = yes
+    }
+}
+
+DI_dm_remove_merchant_company_plaza_registry_05_effect = {
+    if = {
+        limit = {
+            exists = owner
+            owner = { is_alive = yes }
+            has_ongoing_domicile_construction = no
+            OR = { is_domicile_type = merchant_company }
+            has_domicile_building = merchant_company_plaza_registry_05
+        }
+        remove_domicile_building_no_refund = merchant_company_plaza_registry_05
+        if = {
+            limit = { NOT = { has_domicile_building = merchant_company_plaza_registry_05 } }
+            scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
+        }
+    }
+}
+
+DI_dm_lower_to_merchant_company_plaza_registry_06_effect = {
+}
+
+DI_dm_set_merchant_company_plaza_registry_06_effect = {
+    if = {
+        limit = {
+            exists = owner
+            owner = { is_alive = yes }
+            has_ongoing_domicile_construction = no
+            OR = { is_domicile_type = merchant_company }
+        }
+        DI_dm_lower_to_merchant_company_plaza_registry_06_effect = yes
+        DI_dm_add_merchant_company_plaza_registry_06_effect = yes
+    }
+}
+
+DI_dm_remove_merchant_company_plaza_registry_06_effect = {
+    if = {
+        limit = {
+            exists = owner
+            owner = { is_alive = yes }
+            has_ongoing_domicile_construction = no
+            OR = { is_domicile_type = merchant_company }
+            has_domicile_building = merchant_company_plaza_registry_06
+        }
+        remove_domicile_building_no_refund = merchant_company_plaza_registry_06
+        if = {
+            limit = { NOT = { has_domicile_building = merchant_company_plaza_registry_06 } }
             scope:DI_dm_player = { change_variable = { name = DI_dm_changed_count add = 1 } }
         }
     }

@@ -13,7 +13,7 @@
  DI_tm_building_button_tt: "#Bold Left-Click#! to build this building chain at the level selected above. \n#Bold Right-Click#! to destroy this building chain."
  DI_tm_set_settlement_size_tt: "#Bold Left-Click#! to set Settlement Size in the selected provinces to the level chosen above. Empty provinces are skipped.\nThe normal monthly growth or decline still applies afterward."
 
-# --- Extra keys not present in English (review/remove if obsolete) ---
+ # --- Extra keys not present in English (review/remove if obsolete) ---
  DI_00_admin_buildings: "Admin Buildings"
  DI_00_common_buildings: "Common Buildings"
  DI_00_duchy_capital_buildings: "Duchy Capital Buildings"

@@ -48,6 +48,7 @@ forestry_district = {
 
 		#Shared Buildings
 		naphta_pit_1
+		bowyers_workshop_1
 		small_mining_pit_1
 
 		#Minor Resource Buildings (from unused potentials)
@@ -136,6 +137,7 @@ grain_district = {
 		naphta_pit_1
 		small_mining_pit_1
 		cooper_workshop_1
+		harvest_levy_1
 		#Shared Crop Buildings
 		seasonal_labor_shared_1
 		qanat_system_1
@@ -222,6 +224,7 @@ wool_district = {
 		seasonal_labor_shared_1
 		cordwainers_1
 		saddlers_1
+		quilting_workshop_1
 
 		#Minor Resource Buildings (from unused potentials)
 		minor_forestry_1
@@ -454,6 +457,7 @@ stone_district = {
 
 		#Shared Buildings
 		naphta_pit_1
+		tunnelers_guild_1
 		small_mining_pit_1
 
 		#Minor Resource Buildings (from unused potentials)
@@ -540,6 +544,7 @@ fish_district = {
 		naphta_pit_1
 		small_mining_pit_1
 		cooper_workshop_1
+		fishermans_levy_1
 
 		#Minor Resource Buildings (from unused potentials)
 		minor_forestry_1
@@ -612,6 +617,7 @@ wine_district = {
 		tartar_collector_1
 		wanua_wine_barter_1
 		long_term_wine_storage_1
+		soldiers_feast_hall_1
 
 		#Shared Buildings
 		naphta_pit_1
@@ -690,6 +696,7 @@ oil_district = {
 		naphta_pit_1
 		small_mining_pit_1
 		cooper_workshop_1
+		growers_levy_1
 
 		#Minor Resource Buildings (from unused potentials)
 		minor_forestry_1
@@ -784,6 +791,7 @@ rice_district = {
 		naphta_pit_1
 		small_mining_pit_1
 		cooper_workshop_1
+		harvest_levy_1
 		#Shared Crop Buildings
 		seasonal_labor_shared_1
 		qanat_system_1
@@ -873,6 +881,7 @@ millet_district = {
 		#Shared Buildings
 		naphta_pit_1
 		small_mining_pit_1
+		harvest_levy_1
 		#Shared Crop Buildings
 		seasonal_labor_shared_1
 		qanat_system_1
@@ -971,11 +980,13 @@ mine_district = {
 		blast_furnace_1
 		wind_furnace_1
 		weapon_armor_smith_1
+		harness_forge_1
 		alum_apothecary_1
 		tool_smith_1
 
 		#Shared Buildings
 		naphta_pit_1
+		tunnelers_guild_1
 
 		#Minor Resource Buildings (from unused potentials)
 		iron_freeminers_1
@@ -1301,6 +1312,7 @@ furs_district = {
 		furriers_1
 		noble_hunting_lodges_1
 		walrus_hunting_camp_1
+		trackers_lodge_1
 
 		#Shared Buildings
 		naphta_pit_1
@@ -1381,6 +1393,7 @@ spices_district = {
 		#Shared Buildings
 		naphta_pit_1
 		small_mining_pit_1
+		plantation_levy_1
 		seasonal_labor_shared_1
 
 		#Minor Resource Buildings (from unused potentials)
@@ -1454,6 +1467,7 @@ tea_district = {
 		#Shared Buildings
 		naphta_pit_1
 		small_mining_pit_1
+		growers_levy_1
 		seasonal_labor_shared_1
 
 		#Minor Resource Buildings (from unused potentials)
@@ -1673,6 +1687,7 @@ sugar_district = {
 		#Shared Buildings
 		naphta_pit_1
 		small_mining_pit_1
+		plantation_levy_1
 		#Shared Crop Buildings
 		seasonal_labor_shared_1
 		qanat_system_1
@@ -2042,6 +2057,7 @@ hemp_district = {
 
 		#Shared Buildings
 		naphta_pit_1
+		bowyers_workshop_1
 		small_mining_pit_1
 		seasonal_labor_shared_1
 
@@ -2205,6 +2221,7 @@ honey_district = {
 		naphta_pit_1
 		small_mining_pit_1
 		cooper_workshop_1
+		growers_levy_1
 		seasonal_labor_shared_1
 
 		#Minor Resource Buildings (from unused potentials)
@@ -2288,6 +2305,7 @@ fruit_district = {
 		naphta_pit_1
 		small_mining_pit_1
 		cooper_workshop_1
+		growers_levy_1
 		#Shared Crop Buildings
 		seasonal_labor_shared_1
 		qanat_system_1

@@ -425,7 +425,7 @@ processions_2 = {
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
 		ai_opinion_baseline_building_modifier = { VALUE = 2 }
-		ai_urban_input_modifier = { GOOD = trade_good_incense }
+		#ai_urban_input_modifier = { GOOD = trade_good_incense INPUTS = 1 }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
@@ -505,8 +505,8 @@ processions_3 = {
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
 		ai_opinion_baseline_building_modifier = { VALUE = 3 }
-		ai_urban_input_modifier = { GOOD = trade_good_incense }
-		ai_urban_input_modifier = { GOOD = trade_good_honey }
+		#ai_urban_input_modifier = { GOOD = trade_good_incense INPUTS = 1 }
+		#ai_urban_input_modifier = { GOOD = trade_good_honey }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
@@ -586,8 +586,8 @@ processions_4 = {
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
 		ai_opinion_baseline_building_modifier = { VALUE = 4 }
-		ai_urban_input_modifier = { GOOD = trade_good_incense }
-		ai_urban_input_modifier = { GOOD = trade_good_honey }
+		#ai_urban_input_modifier = { GOOD = trade_good_incense INPUTS = 1 }
+		#ai_urban_input_modifier = { GOOD = trade_good_honey }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 4 }
@@ -666,8 +666,8 @@ processions_5 = {
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
 		ai_opinion_baseline_building_modifier = { VALUE = 5 }
-		ai_urban_input_modifier = { GOOD = trade_good_incense }
-		ai_urban_input_modifier = { GOOD = trade_good_honey }
+		#ai_urban_input_modifier = { GOOD = trade_good_incense INPUTS = 1 }
+		#ai_urban_input_modifier = { GOOD = trade_good_honey }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 5 }
@@ -725,7 +725,7 @@ belltower_1 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_copper }
+		#ai_urban_input_modifier = { GOOD = trade_good_copper }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_new_building_modifier = yes
@@ -780,7 +780,7 @@ belltower_2 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_copper }
+		#ai_urban_input_modifier = { GOOD = trade_good_copper }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
@@ -835,7 +835,7 @@ belltower_3 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_copper }
+		#ai_urban_input_modifier = { GOOD = trade_good_copper }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
@@ -890,7 +890,7 @@ belltower_4 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_copper }
+		#ai_urban_input_modifier = { GOOD = trade_good_copper }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 4 }
@@ -944,7 +944,7 @@ belltower_5 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_copper }
+		#ai_urban_input_modifier = { GOOD = trade_good_copper }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 5 }
@@ -1798,7 +1798,7 @@ temple_school_1 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_books_paper }
+		#ai_urban_input_modifier = { GOOD = trade_good_books_paper }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_new_building_modifier = yes
@@ -1963,7 +1963,7 @@ temple_school_2 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_books_paper }
+		#ai_urban_input_modifier = { GOOD = trade_good_books_paper }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
@@ -2128,7 +2128,7 @@ temple_school_3 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_books_paper }
+		#ai_urban_input_modifier = { GOOD = trade_good_books_paper }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
@@ -2293,7 +2293,7 @@ temple_school_4 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_books_paper }
+		#ai_urban_input_modifier = { GOOD = trade_good_books_paper }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 4 }
@@ -2457,7 +2457,7 @@ temple_school_5 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_books_paper }
+		#ai_urban_input_modifier = { GOOD = trade_good_books_paper }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 5 }
@@ -4324,7 +4324,7 @@ hospitals_1 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_medicaments }
+		#ai_urban_input_modifier = { GOOD = trade_good_medicaments }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_new_building_modifier = yes
@@ -4398,7 +4398,7 @@ hospitals_2 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_medicaments }
+		#ai_urban_input_modifier = { GOOD = trade_good_medicaments }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 2 }
@@ -4472,7 +4472,7 @@ hospitals_3 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_medicaments }
+		#ai_urban_input_modifier = { GOOD = trade_good_medicaments }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 3 }
@@ -4546,7 +4546,7 @@ hospitals_4 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_medicaments }
+		#ai_urban_input_modifier = { GOOD = trade_good_medicaments }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 4 }
@@ -4619,7 +4619,7 @@ hospitals_5 = {
 		base = 10
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
-		ai_urban_input_modifier = { GOOD = trade_good_medicaments }
+		#ai_urban_input_modifier = { GOOD = trade_good_medicaments }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_building_upgrade_modifier = { LEVEL = 5 }
@@ -5746,7 +5746,7 @@ processions_1 = {
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
 		ai_opinion_baseline_building_modifier = { VALUE = 1 }
-		ai_urban_input_modifier = { GOOD = trade_good_incense }
+		#ai_urban_input_modifier = { GOOD = trade_good_incense INPUTS = 1 }
 		ai_urban_district_building_modifier = yes
 		ai_capital_preference_modifier = yes
 		ai_regular_new_building_modifier = yes
@@ -5812,7 +5812,7 @@ ecclesiastical_courts_1 = {
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
 		ai_control_baseline_building_modifier = { VALUE = 2 }
-		ai_urban_input_modifier = { GOOD = trade_good_books_paper }
+		#ai_urban_input_modifier = { GOOD = trade_good_books_paper }
 		ai_urban_district_building_modifier = yes
 		ai_control_need_modifier = yes
 		ai_capital_preference_modifier = yes
@@ -5873,7 +5873,7 @@ ecclesiastical_courts_2 = {
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
 		ai_control_baseline_building_modifier = { VALUE = 4 }
-		ai_urban_input_modifier = { GOOD = trade_good_books_paper }
+		#ai_urban_input_modifier = { GOOD = trade_good_books_paper }
 		ai_urban_district_building_modifier = yes
 		ai_control_need_modifier = yes
 		ai_capital_preference_modifier = yes
@@ -5934,7 +5934,7 @@ ecclesiastical_courts_3 = {
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
 		ai_control_baseline_building_modifier = { VALUE = 6 }
-		ai_urban_input_modifier = { GOOD = trade_good_books_paper }
+		#ai_urban_input_modifier = { GOOD = trade_good_books_paper }
 		ai_urban_district_building_modifier = yes
 		ai_control_need_modifier = yes
 		ai_capital_preference_modifier = yes
@@ -5993,7 +5993,7 @@ ecclesiastical_courts_4 = {
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
 		ai_control_baseline_building_modifier = { VALUE = 8 }
-		ai_urban_input_modifier = { GOOD = trade_good_books_paper }
+		#ai_urban_input_modifier = { GOOD = trade_good_books_paper }
 		ai_urban_district_building_modifier = yes
 		ai_control_need_modifier = yes
 		ai_capital_preference_modifier = yes
@@ -6051,7 +6051,7 @@ ecclesiastical_courts_5 = {
 		ai_general_building_modifier = yes
 		ai_pious_building_preference_modifier = yes
 		ai_control_baseline_building_modifier = { VALUE = 10 }
-		ai_urban_input_modifier = { GOOD = trade_good_books_paper }
+		#ai_urban_input_modifier = { GOOD = trade_good_books_paper }
 		ai_urban_district_building_modifier = yes
 		ai_control_need_modifier = yes
 		ai_capital_preference_modifier = yes

@@ -3473,6 +3473,276 @@ hunter_clergy_03 = {
 	
 }
 
+hunter_ducal_01 = {
+	construction_time = slow_construction_time
+
+	flag = hunter
+	
+	can_construct_potential = {
+        trigger_if = {
+            limit = { NOT = { has_variable = DI_tm_building_edit_active } }
+            AND = {
+		scope:holder = { POD_building_requirement_hunter = yes }
+	
+            }
+        }
+    }
+	
+	is_enabled = {
+        trigger_if = {
+            limit = { NOT = { has_variable = DI_tm_building_edit_active } }
+            AND = {
+		scope:holder = { POD_building_requirement_hunter = yes }
+	
+            }
+        }
+    }
+
+	cost_gold = expensive_building_tier_1_cost
+	cost_prestige = expensive_building_tier_1_cost
+	
+	levy = 500
+	
+	county_modifier = {
+		prosperity_growth = 0.2
+	}
+	character_modifier = {
+		monthly_dynasty_prestige = 2
+		monthly_prestige = 0.5
+		knight_limit = 1
+		knight_effectiveness_mult = 0.1
+	}
+	
+	type_icon = "regular_buildings/guild_halls.dds"
+	
+	ai_value = {
+		base = 1000
+	}
+	
+	show_disabled = yes
+	
+	#type = duchy_capital
+	
+	next_building = hunter_ducal_02
+}
+
+hunter_ducal_02 = {
+	construction_time = slow_construction_time
+
+	flag = hunter
+	
+	can_construct_potential = {
+        trigger_if = {
+            limit = { NOT = { has_variable = DI_tm_building_edit_active } }
+            AND = {
+		scope:holder = { POD_building_requirement_hunter = yes }
+		scope:holder = { prestige >= 500 }
+	
+            }
+        }
+    }
+	
+	is_enabled = {
+        trigger_if = {
+            limit = { NOT = { has_variable = DI_tm_building_edit_active } }
+            AND = {
+		scope:holder = { POD_building_requirement_hunter = yes }
+	
+            }
+        }
+    }
+
+	cost_gold = expensive_building_tier_2_cost
+	cost_prestige = expensive_building_tier_2_cost
+	
+	levy = 750
+	
+	county_modifier = {
+		prosperity_growth = 0.5
+	}
+	character_modifier = {
+		monthly_dynasty_prestige = 4
+		monthly_prestige = 1
+		knight_limit = 1
+		knight_effectiveness_mult = 0.15
+	}
+	
+	type_icon = "regular_buildings/guild_halls.dds"
+	
+	ai_value = {
+		base = 1000
+	}
+	
+	show_disabled = yes
+	
+	#type = duchy_capital
+		
+	next_building = hunter_ducal_03
+}
+
+hunter_ducal_03 = {
+	construction_time = slow_construction_time
+
+	flag = hunter
+	
+	can_construct_potential = {
+        trigger_if = {
+            limit = { NOT = { has_variable = DI_tm_building_edit_active } }
+            AND = {
+		scope:holder = { POD_building_requirement_hunter = yes }
+		scope:holder = { prestige >= 750 }
+	
+            }
+        }
+    }
+	
+	is_enabled = {
+        trigger_if = {
+            limit = { NOT = { has_variable = DI_tm_building_edit_active } }
+            AND = {
+		scope:holder = { POD_building_requirement_hunter = yes }
+	
+            }
+        }
+    }
+
+	cost_gold = expensive_building_tier_3_cost
+	cost_prestige = expensive_building_tier_3_cost
+	
+	levy = 1000
+	
+	county_modifier = {
+		prosperity_growth = 1
+	}
+	character_modifier = {
+		monthly_dynasty_prestige = 6
+		monthly_prestige = 1.5
+		knight_limit = 2
+		knight_effectiveness_mult = 0.15
+	}
+	
+	type_icon = "regular_buildings/guild_halls.dds"
+	
+	ai_value = {
+		base = 1000
+	}
+	
+	show_disabled = yes
+	
+	#type = duchy_capital
+		
+	next_building = hunter_ducal_04
+}
+
+hunter_ducal_04 = {
+	construction_time = slow_construction_time
+
+	flag = hunter
+	
+	can_construct_potential = {
+        trigger_if = {
+            limit = { NOT = { has_variable = DI_tm_building_edit_active } }
+            AND = {
+		scope:holder = { POD_building_requirement_hunter = yes }
+		scope:holder = { prestige >= 1000 }
+	
+            }
+        }
+    }
+	
+	is_enabled = {
+        trigger_if = {
+            limit = { NOT = { has_variable = DI_tm_building_edit_active } }
+            AND = {
+		scope:holder = { POD_building_requirement_hunter = yes }
+	
+            }
+        }
+    }
+
+	cost_gold = expensive_building_tier_4_cost
+	cost_prestige = expensive_building_tier_4_cost
+	
+	levy = 1250
+	
+	county_modifier = {
+		prosperity_growth = 1.5
+	}
+	character_modifier = {
+		monthly_dynasty_prestige = 8
+		monthly_prestige = 1.75
+		knight_limit = 2
+		knight_effectiveness_mult = 0.2
+	}
+	
+	type_icon = "regular_buildings/guild_halls.dds"
+	
+	ai_value = {
+		base = 1000
+	}
+	
+	show_disabled = yes
+	
+	#type = duchy_capital
+		
+	next_building = hunter_ducal_05
+}
+
+hunter_ducal_05 = {
+	construction_time = slow_construction_time
+
+	flag = hunter
+	
+	can_construct_potential = {
+        trigger_if = {
+            limit = { NOT = { has_variable = DI_tm_building_edit_active } }
+            AND = {
+		scope:holder = { POD_building_requirement_hunter = yes }
+		scope:holder = { prestige >= 1500 }
+	
+            }
+        }
+    }
+	
+	is_enabled = {
+        trigger_if = {
+            limit = { NOT = { has_variable = DI_tm_building_edit_active } }
+            AND = {
+		scope:holder = { POD_building_requirement_hunter = yes }
+	
+            }
+        }
+    }
+
+	cost_gold = expensive_building_tier_5_cost
+	cost_prestige = expensive_building_tier_5_cost
+	
+	levy = 1500
+	
+	county_modifier = {
+		prosperity_growth = 2
+		district_slot_add = 1
+	}
+	character_modifier = {
+		monthly_dynasty_prestige = 10
+		monthly_prestige = 2
+		knight_limit = 2
+		knight_effectiveness_mult = 0.25
+	}
+	
+	type_icon = "regular_buildings/guild_halls.dds"
+	
+	ai_value = {
+		base = 1000
+	}
+	
+	show_disabled = yes
+	
+	#type = duchy_capital
+		
+	flag = fully_upgraded_duchy_capital_building
+}
+
 hunter_akritai_01 = {
 	construction_time = slow_construction_time
 
